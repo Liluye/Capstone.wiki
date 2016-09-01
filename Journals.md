@@ -1,0 +1,1 @@
+This is where you can find work journals for all team members. We use these journals to track our work on the Capstone project.
