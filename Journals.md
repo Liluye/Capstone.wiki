@@ -1,1 +1,1 @@
-This is where you can find work journals for all team members. We use these journals to track our work on the Capstone project.
+This is where you can find work journals for all team members. We use these journals to track our work on the Capstone project. Time for the journals will be tracked in half hour increments.
