@@ -16,7 +16,7 @@ When choosing which game engines to assess, I decided they needed to be recommen
 |Hot reload allows scripting changes during gameplay|2D support only|
 |Collaborative dashboard makes remote dev easy|Engine is currently in beta|
 |Visual editing and Lua scripting is good for beginners|No free assets to get started|
-|Performs well even on low end devices||
+|Performs well even on low end devices|Code is stored on their servers only|
 
 ###Unreal
 |Pros|Cons|
