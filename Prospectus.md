@@ -9,12 +9,18 @@ Create a database
 Create a database table for player hints
 Connect the game to the database
 
-Add asynchronous multiplayer
-Create puzzle/maze for first level
-Create database table or items
-Create an inventory and items
+####Sprint 2
++Add asynchronous multiplayer
++Create puzzle/maze for first level
++Create database table or items
++Create an inventory and items
 
+####Sprint 3
 Continue with inventory and items
 Add enemy sprites
 
-Finish 
+####Sprint 4
+Finish any unfinished items from previous sprints
+Add any small features
+Clean up code and fix errors
+Prepare for release / final presentation
