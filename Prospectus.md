@@ -43,7 +43,7 @@ This is a list of technologies we are planning on using to create our game. This
 Our group is really excited to work with the Unity game engine. None of us have created a game in the past other than the ones assigned to us through course work. This will be the first time any of us have used Unity and we are all very excited to try it out and learn how to use it. The other area we are all unfamiliar with is how to connect the database to the game. None of us are certain how to implement asynchronous networking.
 
 ###Ethical Considerations
-The following are the list of ethical considerations that we think are most relevant to our project.
+The following is the list of ethical considerations that we think are most relevant to our project.
 + 1.01. Accept full responsibility for their own work.
 + 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 + 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
