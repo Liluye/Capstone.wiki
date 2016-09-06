@@ -40,7 +40,7 @@ This is a list of technologies we are planning on using to create our game. This
 + mySQL database
 
 ###Technical Innovations
-Our group is really excited to work with the Unity game engine. None of us have created a game in the past other than the ones we have to do through our course work. This will be the first time any of us have used Unity and we are all very excited to try it out and learn how to use it. The other area we are all unfamiliar with is how to connect the database to the game. None of us are certain how to implement asynchronous networking.
+Our group is really excited to work with the Unity game engine. None of us have created a game in the past other than the ones assigned to us through course work. This will be the first time any of us have used Unity and we are all very excited to try it out and learn how to use it. The other area we are all unfamiliar with is how to connect the database to the game. None of us are certain how to implement asynchronous networking.
 
 ###Ethical Considerations
 The following are the list of ethical considerations that we think are most relevant to our project.
