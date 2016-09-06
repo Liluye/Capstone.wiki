@@ -1,4 +1,4 @@
-When choosing which game engines to assess, I decided they needed to be recommended on game developer forums and they must have enough available free to make an entire game at no cost.
+When choosing which game engines to assess, they needed to be recommended on game developer forums and they must have enough available free to make an entire game at no cost.
 
 ###Unity
 |Pros|Cons|
