@@ -1,5 +1,5 @@
 ###Project Description
-We are planning on creating a game for our project. This game will be created using the Unity game engine. The plan is to create a top down 2d asynchronous maze/puzzle like game. We want to allow players to exchange hints on how to finish the maze/puzzle and items. We will start with one level and very basic functionality. Our plan is to get the core functionality down first and then start adding extra features and extra levels as time permits. At the beginning of the level we will connect to a database to retrieve the hints and items left from other players. At the end of the level we will allow the player to leave hints and items for other players. We are going to start with just implementing the hints and later, if time permits, add items and enemy sprites.
+Our group's project will be a game created using the Unity game engine. The game will be a top-down 2D asynchronous maze/puzzle-like game. It will allow players to exchange hints on how to complete the maze or puzzle and share items with other players. We will start by creating one level with the ability to share hints in the form of notes around the level. Once we establish that core functionality, we can add extra features such as enemy sprites, items, and additional levels as time permits. At the beginning of the level we will connect to a database to retrieve a selection of hints and items left from other players. At the end of the level we will allow the player to leave hints and items behind. Each level will have traps and puzzles that impede a player's progress, the social aspect of the hints can also be a help or a hindrance depending on whether the previous players are trying to assist or plant false information.
 
 ###Product Backlog
 This is a list of what we want to finish in the game. This list is incomplete and will be updated with more in depth detail as we dig deeper into our project. We plan on having an updated backlog with our feasibility report. 
@@ -40,7 +40,7 @@ This is a list of technologies we are planning on using to create our game. This
 + mySQL database
 
 ###Technical Innovations
-Our group is really excited to work with the Unity game engine. None of us have created a game in the past other than the ones assigned to us through course work. This will be the first time any of us have used Unity and we are all very excited to try it out and learn how to use it. The other area we are all unfamiliar with is how to connect the database to the game. None of us are certain how to implement asynchronous networking.
+Our group is really excited to work with the Unity game engine. None of us have created a full game from start to finish and this will be the first time any of us have used Unity. We are all ready to learn how to use it and create something impressive. We are also unfamiliar with asynchronous networking and what it will take to keep a database up to date with the latest information from several sources. This is a challenge that we are looking forward to figuring out.
 
 ###Ethical Considerations
 The following is the list of ethical considerations that we think are most relevant to our project.
