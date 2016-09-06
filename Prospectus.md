@@ -10,17 +10,17 @@ We are planning on creating a game for our project. This game will be created us
 + Connect the game to the database
 
 ####Sprint 2
-+Add asynchronous multiplayer
-+Create puzzle/maze for first level
-+Create database table or items
-+Create an inventory and items
++ Add asynchronous multiplayer
++ Create puzzle/maze for first level
++ Create database table or items
++ Create an inventory and items
 
 ####Sprint 3
-Continue with inventory and items
-Add enemy sprites
++ Continue with inventory and items
++ Add enemy sprites
 
 ####Sprint 4
-Finish any unfinished items from previous sprints
-Add any small features
-Clean up code and fix errors
-Prepare for release / final presentation
++ Finish any unfinished items from previous sprints
++ Add any small features
++ Clean up code and fix errors
++ Prepare for release / final presentation
