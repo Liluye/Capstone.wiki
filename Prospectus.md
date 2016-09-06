@@ -13,7 +13,7 @@ This is a list of what we want to finish in the game. This list is incomplete an
 ####Sprint 2
 + Add asynchronous multiplayer
 + Create puzzle/maze for first level
-+ Create database table or items
++ Create database table for items
 + Create an inventory and items
 
 ####Sprint 3
