@@ -32,7 +32,7 @@ This is a list of what we want to finish in the game. This list is incomplete an
 + Fighting enemy sprites
 
 ###Technologies we plan on using
-This is a list of technologies we are planning on using to create our game. This list will evolve as we delve deeper into our project but this is what we have come up with thus far.
+This is a list of technologies we are planning on using to create our game. This list will evolve as we delve deeper into our project, but this is what we have come up with thus far.
 + Unity game engine
 + Unity IDE
 + C# and Javascript
