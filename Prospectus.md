@@ -4,10 +4,10 @@ We are planning on creating a game for our project. This game will be created us
 ###Product Backlog
 
 ####Sprint 1
-+    Create game board using Unity game engine
-Create a database
-Create a database table for player hints
-Connect the game to the database
++ Create game board using Unity game engine
++ Create a database
++ Create a database table for player hints
++ Connect the game to the database
 
 ####Sprint 2
 +Add asynchronous multiplayer
