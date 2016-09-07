@@ -45,6 +45,6 @@ When choosing which game engines to assess, they needed to be recommended on gam
 |:--:|:--:|
 |Easy to learn|Added learning curve with GML (GameMaker scripting language)|
 |Free version has enough features for creative game dev|Exporting to some formats cost extra|
-|Well made IDE|The scripting language is very limited|
+|2D focus, with limited 3D|The scripting language is very limited|
 |Resources and tutorials are easy to find|Poor level editor|
-|2D focus, but supports 3D|DRM can become an issue|
+||DRM can become an issue|
