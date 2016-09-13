@@ -6,5 +6,5 @@
 |9/6/2016|4:30|5:00|.5|Writing/editing prospectus|5|
 |9/6/2016|6:00|7:00|1|Game engine review write up in wiki|6|
 |9/11/2016|11:30|2:30|3|Assisted Mick with Feasibility Report, Unity tutorials|9|
-|9/12/2016|10:00|12:00|2|Researched network solutions|12|
-|9/13/2016|12:00|12:30|.5|Server review write up in wiki|12.5|
+|9/12/2016|10:00|12:00|2|Researched network solutions|11|
+|9/13/2016|12:00|12:30|.5|Server review write up in wiki|11.5|
