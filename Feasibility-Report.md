@@ -1,9 +1,9 @@
 ##Feasibility Report
 
 ###Software
-We are using the Unity Game Engine to create our game. Each team member has downloaded and installed it on the computers they will be using for development. Unity has been tested on each of these computers and work properly for what we want.
+We are using the Unity Game Engine to create our game. Each team member has downloaded and installed it on the computers they will be using for development. Unity has been tested on each of these computers and works properly for what we want.
 
-Microsoft Visual Studio is also part of the Unity package so we have also tested to make sure that is working and running correctly on each member's machine. Some members chose to replace Microsoft Visual Studio with the Monodevelop.
+Microsoft Visual Studio is also part of the Unity package so we have also tested to make sure that is working and running correctly on each member's machine. One member is using Linux so Microsoft Visual Studio is replaced with Monodevelop in that instance.
 
 Our team plans on using a mySQL database and we chose to use MariaDB because it is free for us to use through the school. Mick has tested the database by accessing it, adding a table, deleting a table, and adding records.
 
