@@ -9,7 +9,7 @@ Our team plans on using a mySQL database and we chose to use MariaDB because it 
 
 The team is using github for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code.
 
-For the multiplayer networking we are planning on using the unity server.
+For the multiplayer networking we are planning on using the Unity Unet API for client side and it will connect to a DarkRift server.
 
 ###Non Trivial Requirements
 * Create database
