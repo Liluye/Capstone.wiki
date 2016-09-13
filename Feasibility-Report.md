@@ -1,7 +1,15 @@
 ##Feasibility Report
 
 ###Software
-We are using the Unity Game Engine. We have all downloaded and installed it on the computers we are going to be developing with. Microsoft Visual Studio is also part of the Unity package so we have also all tested to make sure that is working and running correctly on our computers.
+We are using the Unity Game Engine to create our game. Each team member has downloaded and installed it on the computers they will be using for development. Unity has been tested on each of these computers and work properly for what we want.
+
+Microsoft Visual Studio is also part of the Unity package so we have also tested to make sure that is working and running correctly on each member's machine. Some members chose to replace Microsoft Visual Studio with the Monodevelop.
+
+Our team plans on using a mySQL database and we chose to use MariaDB because it is free for us to use through the school. Mick has tested the database by accessing it, adding a table, deleting a table, and adding records.
+
+The team is using github for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code.
+
+For the multiplayer networking we are planning on using the unity server.
 
 ###Non Trivial Requirements
 * Create database
@@ -22,6 +30,11 @@ We are using the Unity Game Engine. We have all downloaded and installed it on t
  * Create our own complex AI algorithm
 
 ###Initial Burn Down Chart
+
+####Sprint 1
+####Sprint 2
+####Sprint 3
+
 
 ####Character
 * Character Sprite
@@ -49,9 +62,12 @@ We are using the Unity Game Engine. We have all downloaded and installed it on t
 ####Enemy Sprites
 * Sprites
 * Functionality
+ * Collisions
+ * Movement (change animation direction as sprite changes direction)
 * Sound
 * AI
 
 ###Division of Labor
 
 ###Work Policy
+Each team member shall commit the changes they have made at the end of each development session they have rather the work they were doing is finished or not to ensure other team members can where each section of development stands and does start on a section that is currently being worked by someone else. The plan will be to create blocks for each sprint that will integrate well together. Integration will occur before each sprint and will be tested at this time.
