@@ -42,7 +42,7 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
  * Tile designs
 * Item Sprites
 * Enemy Sprites
-* Set up database and connect to the game
+* Set up database
 
 ####Sprint 2
 * Level Mazes & puzzles
@@ -51,25 +51,19 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
  * Movement (change animation direction as sprite changes direction)
 * Item functionality
 * Character inventory
+* Connect item database to game
 
 ####Sprint 3
-
-
-####Character
-* Character sounds
-
-* Health
-
-####Level
-* Background animation
-* Music and sounds
-
-####Items
+* Enemy AI
 * Sounds
-
-####Enemy Sprites
-* Sound
-* AI
+ * Character
+ * Enemy
+ * Background music
+ * Items
+* Health
+ * Character
+ * Enemy
+* Background level animation
 
 ###Division of Labor
 
