@@ -46,31 +46,31 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
 * Darkrift API plugins work (20 hours)
 
 ####Sprint 2
-* Level Mazes & puzzles
-* Enemy Functionality
+* Level Mazes & puzzles (15 hours)
+* Enemy Functionality (15 hours)
  * Collisions
  * Movement (change animation direction as sprite changes direction)
-* Item functionality
-* Character inventory
-* Connect item database to game
+* Item functionality (10 hours)
+* Character inventory (10 hours)
+* Connect item database to game (7 hours)
 
 ####Sprint 3
-* Enemy AI
-* Sounds
+* Enemy AI (20 hours)
+* Sounds (15 hours)
  * Character
  * Enemy
  * Background music
  * Items
-* Health
+* Health (10 hours)
  * Character
  * Enemy
-* Background level animation
+* Background level animation (15 hours)
 
 ####Final Sprint
-* Project report
-* Clean up code
-* Final debugging and testing
-* User acceptance testing
+* Project report (20 hours)
+* Clean up code and integration (10 hours)
+* Final debugging and testing (30 hours)
+* User acceptance testing (10 hours)
 
 ###Division of Labor
 
