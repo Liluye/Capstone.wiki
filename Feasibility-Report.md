@@ -25,45 +25,50 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
  * Design game mechanics
  * Design puzzles
 * Enemy AI elements (If we implement)
- * Create a simple random direction move-for-move algorith
+ * Create a simple random direction move-for-move algorithm
  * Use pre-existing AI algorithms
  * Create our own complex AI algorithm
 
 ###Initial Burn Down Chart
 
 ####Sprint 1
+* Character Sprite
+ * Colliders
+ * Animation & direction
+* Decide what items to have
+* Level Design
+ * Basic level created
+ * Colliders added
+ * Tile designs
+* Item Sprites
+* Enemy Sprites
+
 ####Sprint 2
+* Level Mazes & puzzles
+* Enemy Functionality
+ * Collisions
+ * Movement (change animation direction as sprite changes direction)
+
 ####Sprint 3
 
 
 ####Character
-* Character Sprite
-* Add Colliders
-* Character Animation
-* Change character direction animation
 * Character sounds
 * Inventory
 * Health
 
 ####Level
-* Design
-* Maze
-* Puzzles
-* Colliders
+
+
 * Background animation
 * Music and sounds
 
 ####Items
-* Decide what items to have
-* Sprites
 * Functionality
 * Sounds
 
 ####Enemy Sprites
-* Sprites
-* Functionality
- * Collisions
- * Movement (change animation direction as sprite changes direction)
+
 * Sound
 * AI
 
