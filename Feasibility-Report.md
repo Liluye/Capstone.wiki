@@ -65,6 +65,12 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
  * Enemy
 * Background level animation
 
+####Final Sprint
+* Project report
+* Clean up code
+* Final debugging and testing
+* User acceptance testing
+
 ###Division of Labor
 
 ###Work Policy
