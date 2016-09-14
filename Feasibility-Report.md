@@ -32,17 +32,18 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
 ###Initial Burn Down Chart
 
 ####Sprint 1
-* Character Sprite
- * Colliders
- * Animation & direction
-* Decide what items to have
+* Character Sprite 
+ * Colliders (7 hours)
+ * Animation & direction (13 hours)
+* Decide what items to have (8 hours)
 * Level Design
- * Basic level created
- * Colliders added
- * Tile designs
-* Item Sprites
-* Enemy Sprites
-* Set up database
+ * Basic level created (2 hours)
+ * Colliders added (5 hours)
+ * Tile designs (3 hours)
+* Item Sprites (2 hour)
+* Enemy Sprites (2 hour)
+* Set up database (10 hours)
+* Darkrift API plugins work (20 hours)
 
 ####Sprint 2
 * Level Mazes & puzzles
@@ -72,6 +73,25 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
 * User acceptance testing
 
 ###Division of Labor
+
+* Sprint 1
+ * April: Darkrift API plugins, writing plugins for server
+ * Brandon: Level Design
+ * Mick: Character Sprite
+ * Molly: Set up database for items and notes, Scrum master
+ * Scott: Decide what items to include, item and enemy sprites
+* Sprint 2
+ * April: Connect item database to game
+ * Brandon: Mazes & puzzles
+ * Mick: Character inventory, Scrum master
+ * Molly: Enemy functionality (animation and movement)
+ * Scott: Item functionality (animation)
+* Sprint 3
+ * April: Sounds
+ * Brandon: Background level animation
+ * Mick: Enemy and character health
+ * Molly: Enemy AI
+ * Scott: Enemy AI, Scrum master
 
 ###Work Policy
 Each team member shall commit the changes they have made at the end of each development session they have rather the work they were doing is finished or not to ensure other team members can where each section of development stands and does start on a section that is currently being worked by someone else. The plan will be to create blocks for each sprint that will integrate well together. Integration will occur before each sprint and will be tested at this time.
