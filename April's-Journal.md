@@ -9,3 +9,4 @@
 |9/12/2016|10:00|12:00|2|Researched network solutions|11|
 |9/13/2016|12:00|12:30|.5|Server review write up in wiki|11.5|
 |9/13/2016|12:30|2:00|1.5|DarkRift installed, read documentation, and demoed|13|
+|9/14/2016|1:30pm|3:00pm|1.5|Created functional server demo for feasibility|14.5|
