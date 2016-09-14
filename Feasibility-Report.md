@@ -77,8 +77,8 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
 * Sprint 1
  * April: Darkrift API plugins, writing plugins for server
  * Brandon: Level Design
- * Mick: Character Sprite
- * Molly: Set up database for items and notes, Scrum master
+ * Mick: Set up database for items and notes
+ * Molly: Character Sprite, Scrum master
  * Scott: Decide what items to include, item and enemy sprites
 * Sprint 2
  * April: Connect item database to game
