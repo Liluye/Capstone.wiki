@@ -11,7 +11,7 @@ The team is using github for our version control. Each member has installed it a
 
 For the multiplayer networking we are planning on using the Unity Unet API for client side and it will connect to a DarkRift server.
 
-###Non Trivial Requirements
+###Non Trivial Requirements + Solutions
 * Create database
  * Use mySql available through GVSU
 * Connect game to database
@@ -92,6 +92,8 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
  * Mick: Enemy and character health
  * Molly: Enemy AI
  * Scott: Enemy AI, Scrum master
+
+Overall we have decided to try to give everyone a chance to work with different aspects of the game. No one has worked with Unity in the past, so we are all starting off on similar levels. April will be doing most of the back-end networking work, as she has done the most research finding a server that will work best for us. Brandon has shown interest in working with level design and creating puzzles and mazes for the initial level and any we create beyond that. Mick has worked briefly with and set up tables using our chosen database, so for the first sprint he will do that before moving on to game design with Molly and Scott. Each sprint will have a volunteer scrum master who will be in charge of making sure everyone is aware of their tasks for that sprint and keeping the team on schedule.
 
 ###Work Policy
 Each team member shall commit the changes they have made at the end of each development session they have rather the work they were doing is finished or not to ensure other team members can where each section of development stands and does start on a section that is currently being worked by someone else. The plan will be to create blocks for each sprint that will integrate well together. Integration will occur before each sprint and will be tested at this time.
