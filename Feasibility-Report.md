@@ -31,7 +31,7 @@ For the multiplayer networking we are planning on using the Unity Unet API for c
 
 ###Initial Project Burn Down Chart
 
-![](https://drive.google.com/open?id=0BywroCcm1F1lVzRSaUhiaGZkTTA)
+![](https://lh4.googleusercontent.com/PhFIii6L83kNMtOzaVgZxRI9liOIGyiuSa6dUqSO_etDGhjHNc17B7Nl2XEq8LUHGilPAGA3vqfOPMY=w1920-h893)
 
 Note: Week 0 is the Feasibility Study due date week
 
