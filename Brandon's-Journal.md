@@ -6,3 +6,4 @@
 |9/16/2016|10:00AM|11:00AM|1|Research and practice with Unity 2D physics|4|
 |9/17/2016|10:00AM|10:30AM|0.5|Obtaining graphics assets|4.5|
 |9/17/2016|11:00AM|2:00PM|3|Designing test rooms, researching scripting and basic 2D physics|7.5|
+|9/17/2016|3:00PM|4:30PM|1.5|Writing practice scripts and further testing 2D concepts|9|
