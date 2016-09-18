@@ -9,16 +9,15 @@ Our team plans on using a mySQL database and we chose to use MariaDB because it 
 
 The team is using github for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code.
 
-For the multiplayer networking we are planning on using the Unity Unet API for client side and it will connect to a DarkRift server.
+For the multiplayer networking we are planning on using the Unity Unet API or DarkRift for client side and it will connect to a DarkRift server.
 
 ###Non Trivial Requirements + Solutions
 * Create database
  * Use mySql available through GVSU
 * Connect game to database
- * Unity server
+ * Create DarkRift plugin for database connection
 * Asynchronous Networking
- * Write our own Asynchronous logic or
- * Use Darkrift API
+ * Use DarkRift Server and write our own plugin for asynchronous connections
 * Creating game elements
  * Design level layouts
  * Use Free sprites
