@@ -29,8 +29,9 @@ For the multiplayer networking we are planning on using the Unity Unet API or Da
  * Create our own complex AI algorithm
 
 ###Initial Project Burn Down Chart
-
 ![](https://drive.google.com/file/d/0B7G7NMXqu_PUdk8tUVZjbDE4Z3M/view?usp=sharing)
+![]
+(https://drive.google.com/file/d/0B7G7NMXqu_PUdk8tUVZjbDE4Z3M/view?usp=sharing)
 
 Note: Week 0 is the Feasibility Study due date week
 
