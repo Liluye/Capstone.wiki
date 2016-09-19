@@ -14,6 +14,7 @@ The team is using github for our version control. Each member has installed it a
  * Create DarkRift plugin for database connection
 * Asynchronous Networking
  * Use DarkRift Server and write our own plugin for asynchronous connections
+ * [Server Demo](https://www.youtube.com/watch?v=Bb-kiGPopZg)
 * Creating game elements
  * Design level layouts
  * Use Free sprites
@@ -29,6 +30,8 @@ The team is using github for our version control. Each member has installed it a
 ![initialprojectburndown](https://cloud.githubusercontent.com/assets/7062961/18617920/c4382c72-7da9-11e6-9211-071423b922fb.png)
 
 Note: Week 0 is the Feasibility Study due date week
+
+[Burndown Chart Excel Sheet](https://docs.google.com/spreadsheets/d/1L4wf26oGtBhVj6xI8me96UXVVtsq5CAGUnv3p_hzCnY/edit?usp=sharing)
 
 ###Sprint Breakdown
 
