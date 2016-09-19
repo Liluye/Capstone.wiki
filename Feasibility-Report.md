@@ -20,6 +20,7 @@ The team is using github for our version control. Each member has installed it a
  * Use Free sprites
  * Design game mechanics
  * Design puzzles
+ * [Unity movement demo](https://www.youtube.com/watch?v=kSSn8Jomscw&feature=youtu.be)
 * Enemy AI elements (If we implement)
  * Create a simple random direction move-for-move algorithm
  * Use pre-existing AI algorithms
