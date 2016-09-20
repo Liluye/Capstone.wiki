@@ -3,7 +3,7 @@
 ###Software
 We are using the Unity Game Engine to create our game. The decision to use Unity occured after a series of hands-on [[game engine reviews|Game Engine Reviews]]. Each team member has downloaded and installed it on the computers they will be using for development. Unity has been tested on each of these computers and works properly for what we want. Microsoft Visual Studio is also part of the Unity package so we have also tested to make sure that is working and running correctly on each member's machine. One member is using Linux so Microsoft Visual Studio is replaced with Monodevelop in that instance.
 
-Our team plans on using a mySQL database and we chose to use MariaDB because it is free for us to use through the school. Mick has tested the database by accessing it, adding a table, deleting a table, and adding records. For the multiplayer networking several servers were [[reviewed|Server Reviews]], based on that information we are planning on using the Unity Unet API or DarkRift for client side and it will connect to a DarkRift server. DarkRift plugins need to be written to connect the DarkRift server with our database, as well as dealing with asynchronous networking.
+Our team plans on using a mySQL database and we chose to use MariaDB because it is free for us to use through the school. Mick has tested the database by accessing it, adding a table, deleting a table, and adding records. For the multiplayer networking several servers were [[reviewed|Server Reviews]], based on that information we are planning on utilizing the Unity Unet API or DarkRift for client and server sides. For DarkRift, plugins need to be written to connect the DarkRift server with our database, as well as dealing with asynchronous networking. We are still determining which solution will be the best for what we are trying to accomplish.
 
 The team is using github for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code.
 
@@ -11,10 +11,12 @@ The team is using github for our version control. Each member has installed it a
 * Create database
  * Use mySql available through GVSU
 * Connect game to database
+ * Connect using Unity networking API or
  * Create DarkRift plugin for database connection
 * Asynchronous Networking
+ * Use Unity Low Level API (LLAPI) for asynchronous networking or
  * Use DarkRift Server and write our own plugin for asynchronous connections
- * [Server Demo](https://www.youtube.com/watch?v=Bb-kiGPopZg)
+ * [DarkRift Server Demo](https://www.youtube.com/watch?v=Bb-kiGPopZg)
 * Creating game elements
  * Design level layouts
  * Use Free sprites
@@ -48,7 +50,7 @@ Note: Week 0 is the Feasibility Study due date week
 * Item Sprites (2 hour)
 * Enemy Sprites (2 hour)
 * Set up database (10 hours)
-* Darkrift API plugins work (20 hours)
+* Networking API work (20 hours)
 
 ####Sprint 2
 * Level Mazes & puzzles (15 hours)
@@ -80,7 +82,7 @@ Note: Week 0 is the Feasibility Study due date week
 ###Division of Labor
 
 * Sprint 1
- * April: Darkrift API plugins, writing plugins for server
+ * April: Determine correct solution for networking and set it up
  * Brandon: Level Design
  * Mick: Set up database for items and notes
  * Molly: Character Sprite, Scrum master
