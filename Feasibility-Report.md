@@ -26,7 +26,7 @@ The team is using github for our version control. Each member has installed it a
  * [Unity movement demo](https://www.youtube.com/watch?v=kSSn8Jomscw&feature=youtu.be)
 * Enemy AI elements (If we implement)
  * Create a simple random direction move-for-move algorithm
-  * [Enemy AI](https://www.youtube.com/watch?v=ETgYaD8xXiQ)
+ * [Enemy AI](https://www.youtube.com/watch?v=ETgYaD8xXiQ)
  * Use pre-existing AI algorithms
  * Create our own complex AI algorithm
 
