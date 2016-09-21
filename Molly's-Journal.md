@@ -4,3 +4,4 @@
 |9/9|20:00|21:30|1.5|Downloaded and installed Unity; watched some introductory videos on getting started|2.5|
 |9/14|16:00|18:00|2|Group meeting for feasibility report|4.5|
 |9/17|12:15|13:15|1|Finished Feasibility Report; worked on a spreadsheet for organizing burn down chart information|5.5|
+|9/20|19:45|20:45|1|Worked on team evaluations and watched through some tutorials on character animation on Unity|6.5|
