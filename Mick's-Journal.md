@@ -6,3 +6,4 @@
 |9/13/2016|11:30am|2:30pm|3|Worked on Feasibility and made 2d character animation in Unity|8.5|
 |9/14/2016|1:30pm|3:00pm|1.5|Created 2d character to demo for group|10|
 |9/14/2016|4:00pm|6:00pm|2.0|Group feasibility meeting|12.0|
+|9/21/2016|9:45am|12:00pm|2.5|Edit feasibility, prepare presentation|14.5|
