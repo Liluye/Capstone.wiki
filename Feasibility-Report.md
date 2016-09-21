@@ -5,7 +5,7 @@ We are using the Unity Game Engine to create our game. The decision to use Unity
 
 Our team plans on using a MySQL database and we chose to use MariaDB because it is free for us to use through the school. Mick has tested the database by accessing it, adding a table, deleting a table, and adding records. For the multiplayer networking several servers were [[reviewed|Server Reviews]], based on that information we are planning on utilizing the Unity UNet API or DarkRift for client and server sides. For DarkRift, plugins need to be written to connect the DarkRift server with our database, as well as dealing with asynchronous networking. We are still determining which solution will be the best for what we are trying to accomplish.
 
-The team is using GitHub for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code. We plan on using a branching scheme in GitHub to reduce merge conflicts and will review code before it is merged with the Master branch.
+The team is using GitHub for our version control. Each member has installed it and ensured that it is working correctly. This will be used to hold all of our documentation, journals, and source code. We plan on using a branching scheme in GitHub to reduce merge conflicts and will review code before it is merged with the master branch.
 
 ###Non Trivial Requirements + Solutions
 * Create database
@@ -16,7 +16,7 @@ The team is using GitHub for our version control. Each member has installed it a
 * Asynchronous Networking
  * Use Unity Low Level API (LLAPI) for asynchronous networking or
  * Use DarkRift Server and write our own plugin for asynchronous connections
- * [DarkRift Server Demo](https://www.youtube.com/watch?v=Bb-kiGPopZg)
+ * [DarkRift Server demo](https://www.youtube.com/watch?v=Bb-kiGPopZg)
 * Creating game elements
  * Design level layouts
  * Use Free sprites
@@ -103,7 +103,7 @@ Note: Week 0 is the Feasibility Study due date week
  * Molly: Enemy AI
  * Scott: Enemy AI, Scrum master
 
-Overall we have decided to try to give everyone a chance to work with different aspects of the game. No one has worked with Unity in the past, so we are all starting off on similar levels. April will be doing most of the back-end networking work, as she has done the most research finding a server that will work best for us. She is also our GitHub guru and will help deal with any merge conflicts we do have. Brandon has shown interest in working with level design and creating puzzles and mazes for the initial level and any we create beyond that. Mick has worked briefly with and set up tables using our chosen database, so for the first sprint he will do that before moving on to game design with Molly and Scott. Each sprint will have a volunteer scrum master who will be in charge of making sure everyone is aware of their tasks for that sprint and keeping the team on schedule.
+Overall we have decided to try to give everyone a chance to work with different aspects of the game. No one has worked with Unity in the past, so we are all starting off on similar levels. April will be doing most of the back-end networking work, as she has done the most research finding a server that will work best for us. She is also our GitHub guru and will help deal with any merge conflicts we have. Brandon has shown interest in working with level design and creating puzzles and mazes for the initial level and any we create beyond that. Mick has worked briefly with and set up tables using our chosen database, so for the first sprint he will do that before moving on to game design with Molly and Scott. Each sprint will have a volunteer scrum master who will be in charge of making sure everyone is aware of their tasks for that sprint and keeping the team on schedule.
 
 ###Work Policy
 Each team member shall make a final commit of the changes they have made at the end of each development session. This commit will occur whether or not they have finished what they are working on to ensure the other team members can see where each section of development stands at the start of each sprint. The plan will be to create blocks for each sprint that will integrate well together. Integration will occur at the end of each sprint and will be tested before work on the next sprint begins.
