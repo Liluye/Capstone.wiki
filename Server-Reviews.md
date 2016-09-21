@@ -1,3 +1,10 @@
+###Unity UNet
+|Pros|Cons|
+|:--:|:--:|
+|built into Unity|Laggy service|
+|free for 20 connections|Unclear how it is hosted|
+|Consistency between networking setup and game dev||
+
 ###Photon Cloud
 
 |Pros|Cons|
@@ -38,4 +45,4 @@ I contacted Forge and they were discussing giving us a student account in advanc
 |Event driven||
 |Clear documentation||
 
-DarkRift provides what we would need for our server solution but it isn't out-of-the-box. This means we will have to write all the plugins to make the server do what we need ourselves. That isn't a bad thing, it will keep networking a technical innovation in our project.
+DarkRift provides what we would need for our server solution but it isn't out-of-the-box. This means we will have to write all the plugins to make the server do what we need ourselves.
