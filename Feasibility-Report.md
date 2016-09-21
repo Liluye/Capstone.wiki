@@ -22,6 +22,7 @@ The team is using GitHub for our version control. Each member has installed it a
  * Use Free sprites
  * Design game mechanics
  * Design puzzles
+ * [Potential item list](https://docs.google.com/spreadsheets/d/1HyDRF3GFOqncxPWQDp1Lo5gTS0-7gcwHpWsMep_jJnI/edit?usp=sharing)
  * [Unity animation demo](https://www.youtube.com/watch?v=R10pZi7XzF8&feature=youtu.be)
  * [Unity movement demo](https://www.youtube.com/watch?v=kSSn8Jomscw&feature=youtu.be)
 * Enemy AI elements (If we implement)
