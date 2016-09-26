@@ -12,3 +12,4 @@
 |9/14/2016|1:30|3:00|1.5|Created functional server demo for feasibility|14.5|
 |9/14/2016|4:00|5:30|1.5|Meeting for feasibility report|16|
 |9/18/2016|3:30|4:00|.5|Editing feasibility report|16.5|
+|9/25/2016|8:30|10:30|2|Unity UNet vs DarkRift capability study|18.5|
