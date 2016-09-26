@@ -8,4 +8,5 @@
 |9/14/2016|4:00pm|6:00pm|2.0|Group feasibility meeting|12.0|
 |9/21/2016|9:45am|12:00pm|2.5|Edit feasibility, prepare presentation|14.5|
 |9/24/2016|1:30pm|3:30pm|2|Downloaded dia, made several database designs|16.5|
-|9/24/2016|2:00pm|3:00pm|1|Added file hierarchy to the repo for unity|17.5|
+|9/26/2016|2:00pm|3:00pm|1|Added file hierarchy to the repo for unity|17.5|
+|9/26/2016|4:00pm|6:00pm|2|Group Meeting|19.5|
