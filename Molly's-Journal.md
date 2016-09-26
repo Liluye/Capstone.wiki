@@ -7,3 +7,4 @@
 |9/20|19:45|20:45|1|Worked on team evaluations and watched through some tutorials on character animation on Unity|6.5|
 |9/25|14:00|15:00|1|Animated some characters for review at next meeting|7.5|
 |9/25|18:00|19:00|1|Animated character for idle; added colliders and background|8.5|
+|9/26|16:00|18:00|2|Group meeting|10.5|
