@@ -8,3 +8,4 @@
 |9/25|14:00|15:00|1|Animated some characters for review at next meeting|7.5|
 |9/25|18:00|19:00|1|Animated character for idle; added colliders and background|8.5|
 |9/26|16:00|18:00|2|Group meeting|10.5|
+|10/2|16:00|18:30|2.5|Character animations for idle, walk, and punch; fixed some collision issues; added files from local test project to the main project|13|
