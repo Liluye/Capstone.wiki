@@ -15,4 +15,6 @@
 |9/25/2016|8:30|10:30|2|Unity UNet vs DarkRift capability study|18.5|
 |9/26/2016|2:00|3:00|1|Helped setup project structure and created issue tracking in github|19.5|
 |9/26/2016|4:00|6:00|2|Group meeting|21.5|
-|9/29/2016|9:30|12:30|3|Setup DarkRift server with a MySQL connection plugin|24.5|
+|9/29/2016|9:30|12:30|3|Setup DarkRift server with a MySQL libraries|24.5|
+|10/1/2016|2:00|5:00|3|Work to connect DarkRift to database|27.5|
+|10/2/2016|1:00|3:00|2|Continued working on database connection|29.5|
