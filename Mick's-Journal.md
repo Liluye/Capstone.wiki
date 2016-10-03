@@ -10,3 +10,4 @@
 |9/24/2016|1:30pm|3:30pm|2|Downloaded dia, made several database designs|16.5|
 |9/26/2016|2:00pm|3:00pm|1|Added file hierarchy to the repo for unity|17.5|
 |9/26/2016|4:00pm|6:00pm|2|Group Meeting|19.5|
+|9/30/2016|1:00pm|4:00pm|3|Database design, research how to make inventory slots|22.5|
