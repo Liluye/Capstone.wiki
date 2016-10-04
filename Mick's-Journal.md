@@ -12,3 +12,4 @@
 |9/26/2016|4:00pm|6:00pm|2|Group Meeting|19.5|
 |9/30/2016|1:00pm|4:00pm|3|Database design, research how to make inventory slots|22.5|
 |10/3/2016|4:00pm|4:30pm|.5|Scheduled conference room and group emails|23|
+|10/4/2016|1:00pm|5:00pm|4|Set up Local hosted mysql database and updated database design|27|
