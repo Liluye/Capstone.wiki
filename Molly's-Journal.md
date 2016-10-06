@@ -10,3 +10,4 @@
 |9/26|16:00|18:00|2|Group meeting|10.5|
 |10/2|16:00|18:30|2.5|Character animations for idle, walk, and punch; fixed some collision issues; added files from local test project to the main project|13|
 |10/4|18:15|19:15|1|Added and changed key input for movement and other functionality. Added a method for item use for next sprint. Added comments for details that must be changed within the Unity scene.|14|
+|10/5|16:00|18:00|2|Group meeting for Sprint 1|16|
