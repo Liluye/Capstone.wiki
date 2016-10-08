@@ -13,3 +13,4 @@
 |9/30/2016|1:00pm|4:00pm|3|Database design, research how to make inventory slots|22.5|
 |10/3/2016|4:00pm|4:30pm|.5|Scheduled conference room and group emails|23|
 |10/4/2016|1:00pm|5:00pm|4|Set up Local hosted mysql database w/April and updated database design|27|
+|10/8/2016|11:30am|12:30pm|1|Put together and sent issues email for sprint report|28|
