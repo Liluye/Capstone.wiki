@@ -8,3 +8,7 @@
 |9/17/2016|11:00AM|2:00PM|3|Designing test rooms, researching scripting and basic 2D physics|7.5|
 |9/17/2016|3:00PM|4:30PM|1.5|Writing practice scripts and further testing 2D concepts|9|
 |9/26/2016|4:00PM|6:00PM|2|Group meeting for sprint 1|11|
+|10/04/2016|10:00AM|11:00AM|1|Obtaining new graphics assets|12|
+|10/05/2016|4:00PM|6:00PM|2|Group meeting for sprint 1|14|
+|10/08/2016|10:00PM|12:00PM|2|Designing first level and graphics|16|
+|10/08/2016|4:00PM|6:00PM|2|Implementing first level, researching Unity|18|
