@@ -14,3 +14,4 @@
 |10/6|11:00|11:30|.5|Worked on sprint report and added some character/enemy sprites to the repo|16.5|
 |10/8|21:00|22:30|1.5|Added character sprite to scene in repo, added animation, updated code to include the animation, and worked on the sprint report|18|
 |10/9|12:45|13:15|.5|Fixed transitions between animations|18.5|
+|10/9|16:30|17:30|1|Redid animations and transitions from earlier in the demo; housekeeping for the sprint report and burndown chart|19.5|
