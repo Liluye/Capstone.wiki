@@ -12,3 +12,4 @@
 |10/4|18:15|19:15|1|Added and changed key input for movement and other functionality. Added a method for item use for next sprint. Added comments for details that must be changed within the Unity scene.|14|
 |10/5|16:00|18:00|2|Group meeting for Sprint 1|16|
 |10/6|11:00|11:30|.5|Worked on sprint report and added some character/enemy sprites to the repo|16.5|
+|10/8|21:00|22:30|1.5|Added character sprite to scene in repo, added animation, updated code to include the animation, and worked on the sprint report|18|
