@@ -19,3 +19,5 @@
 |10/1/2016|2:00|5:00|3|DarkRift API study for database connection|27.5|
 |10/2/2016|1:00|3:30|2.5|Work to connect DarkRift to database|30|
 |10/4/2016|1:00|5:00|4|Setup local MySQL database with Mick and connected DarkRift server to it|34|
+|10/8/2016|12:00|3:30|3.5|Testing DarkRift MySQL database plugin|37.5|
+|10/9/2016|9:30|10:00|.5|Fixed DarkRift assembly error during build|38|
