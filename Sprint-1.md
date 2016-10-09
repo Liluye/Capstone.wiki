@@ -2,6 +2,12 @@
 #### Progress Reflection:
 * Overall, the first sprint went well. We each had to learn Unity, as none of us had ever experienced working with it before, but it became easier as we spent time on it and using available resources to learn it.
 * As a group, we seem willing to consider ideas without judging and if there are legitimate arguments against an idea, each member is able to let it go without hard feelings. That is a great thing to have in a group creating something new.
+* The following tasks were completed during Sprint 1:
+ * Character Creation (sprite choice, animation, colliders, and scripts)
+ * Item Creation (decision of items and sprites)
+ * Level Creation (basic level created, colliders, and design)
+ * Database Creation (database design, creation, and connection to DarkRift)
+ * DarkRift API (creating server and connecting to mySQL database)
 
 #### Problems Encountered:
 * As a group we all had different mental models of the game. This made it difficult for all of us to get on the same page and we think we are still thinking a little differently about the project. This is still a work in a progress and we are trying to fix this by meeting fairly often and discussing different aspects of the project.
