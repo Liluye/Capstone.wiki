@@ -29,6 +29,7 @@
 * We have decided that if any of these tasks get done ahead of the projected time we set for them, we will pull ahead tasks from our next sprint. This will either mean doing research on the task to be prepared for the next sprint or actually beginning the task.
 
 #### Updated burn down chart:
+![s1_burndown](https://cloud.githubusercontent.com/assets/15160685/19226218/6033cb40-8e76-11e6-9677-b64db47a6f51.PNG)
 
 #### Conclusion:
 We feel that so far we have worked well as a team. The game itself is coming along well and we have made decisions as a group as to what we want it to look like and where we want to take it next. Although some components have not come together yet, the game works to the expectations we set at the beginning of the project and we believe we will be able to keep meeting them.
