@@ -12,3 +12,5 @@
 |10/05/2016|4:00PM|6:00PM|2|Group meeting for sprint 1|14|
 |10/08/2016|10:00PM|12:00PM|2|Designing first level and graphics|16|
 |10/08/2016|4:00PM|6:00PM|2|Implementing first level, researching Unity|18|
+|10/09/2016|1:00PM|5:00PM|4|Redesigning demo, researching unity and git|22|
+|10/10/2016|7:00PM|9:30PM|2.5|Fixing camera, level collisions|24.5|
