@@ -1,6 +1,6 @@
 ### Sprint 1 Report (_Prepared by Molly Alger_)
 #### Progress Reflection:
-* Overall, the first sprint went well. We each had to learn Unity, as none of us had ever experienced working with it before, but it became easier as we spent time on it and using available resources to learn it.
+* Overall, the first sprint went well. We each had to learn Unity, as none of us had any experienced working with it before, but it became easier as we spent time on it and used available resources to learn it.
 * As a group, we seem willing to consider ideas without judging and if there are legitimate arguments against an idea, each member is able to let it go without hard feelings. That is a great thing to have in a group creating something new.
 * We overestimated quite a few of our tasks, but this was expected as no one had worked with Unity before, so we did not know how long it would take to make ourselves acquainted with it.
 * The following tasks were completed during Sprint 1:
@@ -11,8 +11,8 @@
  * DarkRift API (creating server and connecting to mySQL database)
 
 #### Problems Encountered:
-* As a group we all had different mental models of the game. This made it difficult for all of us to get on the same page and we think we are still thinking a little differently about the project. This is still a work in a progress and we are trying to fix this by meeting fairly often and discussing different aspects of the project.
-* We had some issues setting up the mySQL database on our local computer. We have never done it before and didn't know what we were doing. It took some time to figure out how to do it and how to set it up. We just kept working on it until we figured it out.
+* As a group we all had different mental models of the game. This made it difficult for all of us to get on the same page and even now we are each thinking a little differently about the project. This is still a work in a progress and we are trying to fix this by meeting fairly often and discussing different aspects of the project.
+* We had some issues setting up the MySQL database on our local computer. We have never done it before and didn't know what we were doing, the MySQL Workbench was confusing at first. We just kept working on it until we figured it out.
 * Getting the server to connect to MySQL was more complicated than expected. The documentation was a bit sparse when it came to getting the correct MySQL libraries and we were struggling with the idiosyncrasies of an unfamiliar language (C#) and an unfamiliar IDE (Monodevelop). Fortunately the creator of DarkRift and the DarkRift community are very helpful and we were able to find assistance online.
 * Trying to figure out exactly how we were going to implement what we have worked on was a bit confusing for everyone. Each member was waiting for the other members to push to the repo before they pushed to the repo. We will work to find a clearer path and better manage individual commits to the repository.
 * We also had trouble as a team with communicating what we envisioned for the game itself, especially when it game to game style and sprites. We hope to improve our communications in the coming sprints to avoid this in the future. One way to do this is to send ideas about the game as emails rather than just waiting until meetings to share them.
