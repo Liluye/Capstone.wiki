@@ -32,7 +32,8 @@
 ![s1_burndownfinal](https://cloud.githubusercontent.com/assets/15160685/19317883/813c3caa-9074-11e6-8e66-78ed8c9fae42.PNG)
 
 #### Demo:
-[Sprint 1 Demo](https://www.youtube.com/watch?v=BZ7kqIOGBQ0&feature=youtu.be)
+[Sprint 1 Demo Close Up with Collisions](https://www.youtube.com/watch?v=BZ7kqIOGBQ0&feature=youtu.be)
+[Sprint 1 Demo with Full Level View](https://www.youtube.com/watch?v=9P84h1aVowk&feature=youtu.be)
 
 #### Conclusion:
 We feel that so far we have worked well as a team. The game itself is coming along well and we have made decisions as a group as to what we want it to look like and where we want to take it next. Although some components have not come together yet, the game works to the expectations we set at the beginning of the project and we believe we will be able to keep meeting them.
