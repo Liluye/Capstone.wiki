@@ -1,4 +1,4 @@
-### Sprint 1 Report (_Prepared by Molly Alger_)
+### Sprint 1 Report for The Adventures of Baldric (_Prepared by Molly Alger_)
 #### Progress Reflection:
 * Overall, the first sprint went well. We each had to learn Unity, as none of us had any experience working with it before, but it became easier as we spent time on it and used available resources to learn it.
 * As a group, we seem willing to consider ideas without judging and if there are legitimate arguments against an idea, each member is able to let it go without hard feelings. That is a great thing to have in a group creating something new.
