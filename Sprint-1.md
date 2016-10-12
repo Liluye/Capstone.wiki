@@ -4,11 +4,11 @@
 * As a group, we seem willing to consider ideas without judging and if there are legitimate arguments against an idea, each member is able to let it go without hard feelings. That is a great thing to have in a group creating something new.
 * We overestimated quite a few of our tasks, but this was expected as no one had worked with Unity before, so we did not know how long it would take to make ourselves acquainted with it.
 * The following tasks were completed during Sprint 1:
- * Character Creation (sprite choice, animation, colliders, and scripts)
- * Item Creation (decision of items and sprites)
- * Level Creation (basic level created, colliders, and design)
- * Database Creation (database design, creation, and connection to DarkRift)
- * DarkRift API (creating server and connecting to mySQL database)
+ * [Character Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/character) (sprite choice, animation, colliders, and scripts)
+ * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) (decision of items and sprites)
+ * [Level Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/levels) (basic level created, colliders, and design)
+ * [Database Creation](https://github.com/Liluye/Capstone/tree/master/Database%20Designs) (database design, creation, and connection to DarkRift)
+ * [DarkRift Server](https://github.com/Liluye/Capstone/tree/master/DarkRift)(creating server and connecting to MySQL database)
 
 #### Problems Encountered:
 * As a group we all had different mental models of the game. This made it difficult for all of us to get on the same page and we are each still thinking a little differently about the project. This is still a work in progress and we are trying to fix this by meeting fairly often and discussing different aspects of the project.
