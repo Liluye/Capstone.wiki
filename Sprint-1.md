@@ -33,6 +33,7 @@
 
 #### Demo:
 [Sprint 1 Demo Close Up with Collisions](https://www.youtube.com/watch?v=BZ7kqIOGBQ0&feature=youtu.be)
+
 [Sprint 1 Demo with Full Level View](https://www.youtube.com/watch?v=9P84h1aVowk&feature=youtu.be)
 
 #### Conclusion:
