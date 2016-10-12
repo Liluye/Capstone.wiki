@@ -31,5 +31,8 @@
 #### Updated burn down chart:
 ![s1_burndown](https://cloud.githubusercontent.com/assets/15160685/19226218/6033cb40-8e76-11e6-9677-b64db47a6f51.PNG)
 
+#### Demo:
+[Sprint 1 Demo](https://www.youtube.com/watch?v=BZ7kqIOGBQ0&feature=youtu.be)
+
 #### Conclusion:
 We feel that so far we have worked well as a team. The game itself is coming along well and we have made decisions as a group as to what we want it to look like and where we want to take it next. Although some components have not come together yet, the game works to the expectations we set at the beginning of the project and we believe we will be able to keep meeting them.
