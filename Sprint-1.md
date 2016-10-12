@@ -8,7 +8,7 @@
  * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) (decision of items and sprites)
  * [Level Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/levels) (basic level created, colliders, and design)
  * [Database Creation](https://github.com/Liluye/Capstone/tree/master/Database%20Designs) (database design, creation, and connection to DarkRift)
- * [DarkRift Server](https://github.com/Liluye/Capstone/tree/master/DarkRift)(creating server and connecting to MySQL database)
+ * [DarkRift Server](https://github.com/Liluye/Capstone/tree/master/DarkRift) (creating server and connecting to MySQL database)
 
 #### Problems Encountered:
 * As a group we all had different mental models of the game. This made it difficult for all of us to get on the same page and we are each still thinking a little differently about the project. This is still a work in progress and we are trying to fix this by meeting fairly often and discussing different aspects of the project.
