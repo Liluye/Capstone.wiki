@@ -29,7 +29,7 @@
 * We have decided that if any of these tasks get done ahead of the projected time we set for them, we will pull ahead tasks from our next sprint. This will either mean doing research on the task to be prepared for the next sprint or actually beginning the task.
 
 #### Updated burn down chart:
-![s1_burndown](https://cloud.githubusercontent.com/assets/15160685/19226218/6033cb40-8e76-11e6-9677-b64db47a6f51.PNG)
+![s1_burndownnew](https://cloud.githubusercontent.com/assets/15160685/19310888/46084832-905a-11e6-808a-831ea746f26a.PNG)
 
 #### Demo:
 [Sprint 1 Demo](https://www.youtube.com/watch?v=BZ7kqIOGBQ0&feature=youtu.be)
