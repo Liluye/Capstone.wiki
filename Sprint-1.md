@@ -2,7 +2,7 @@
 #### Progress Reflection:
 * Overall, the first sprint went well. We each had to learn Unity, as none of us had any experience working with it before, but it became easier as we spent time on it and used available resources to learn it.
 * As a group, we seem willing to consider ideas without judging and if there are legitimate arguments against an idea, each member is able to let it go without hard feelings. That is a great thing to have in a group creating something new.
-* We overestimated quite a few of our tasks, but this was expected as no one had worked with Unity before, so we did not know how long it would take to make ourselves acquainted with it.
+* We overestimated quite a few of our tasks, but this was expected as no one has worked with Unity before, so we did not know how long it would take to become acquainted with it.
 * The following tasks were completed during Sprint 1:
  * [Character Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/character) (sprite choice, animation, colliders, and scripts)
  * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) ([decision of items](https://docs.google.com/spreadsheets/d/1HyDRF3GFOqncxPWQDp1Lo5gTS0-7gcwHpWsMep_jJnI/edit?usp=sharing) and sprites)
@@ -19,7 +19,7 @@
 * We had some issues with GitHub and Unity, making some merge conflicts near the end of the sprint. We recovered well from this, but we are still looking for ways to keep this from happening in the future.
 
 #### Projected Progress:
-* According to our burndown chart, we are well on track to complete our project on time.
+* According to our burn down chart, we are well on track to complete our project on time.
 * For the next sprint, we are set to work on the following:
  * Level mazes and puzzles
  * Enemy functionality
