@@ -5,7 +5,7 @@
 * We overestimated quite a few of our tasks, but this was expected as no one had worked with Unity before, so we did not know how long it would take to make ourselves acquainted with it.
 * The following tasks were completed during Sprint 1:
  * [Character Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/character) (sprite choice, animation, colliders, and scripts)
- * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) ([decision of items](https://docs.google.com/spreadsheets/d/1HyDRF3GFOqncxPWQDp1Lo5gTS0-7gcwHpWsMep_jJnI/edit#gid=0) and sprites)
+ * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) ([decision of items](https://docs.google.com/spreadsheets/d/1HyDRF3GFOqncxPWQDp1Lo5gTS0-7gcwHpWsMep_jJnI/edit?usp=sharing) and sprites)
  * [Level Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/levels) (basic level created, colliders, and design)
  * [Database Creation](https://github.com/Liluye/Capstone/tree/master/Database%20Designs) (database design, creation, and connection to DarkRift)
  * [DarkRift Server](https://github.com/Liluye/Capstone/tree/master/DarkRift) (creating server and connecting to MySQL database)
