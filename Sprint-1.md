@@ -7,7 +7,7 @@
  * [Character Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/character) (sprite choice, animation, colliders, and scripts)
  * [Item Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/items) ([decision of items](https://docs.google.com/spreadsheets/d/1HyDRF3GFOqncxPWQDp1Lo5gTS0-7gcwHpWsMep_jJnI/edit?usp=sharing) and sprites)
  * [Level Creation](https://github.com/Liluye/Capstone/tree/master/MazeGame/Assets/levels) (basic level created, colliders, and design)
- * [Database Creation](https://github.com/Liluye/Capstone/tree/master/Database%20Designs) (database design, creation, and connection to DarkRift)
+ * [Database Creation](https://github.com/Liluye/Capstone/tree/master/Database%20Designs) (database design and creation)
  * [DarkRift Server](https://github.com/Liluye/Capstone/tree/master/DarkRift) (creating server and connecting to MySQL database)
 
 #### Problems Encountered:
