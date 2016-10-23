@@ -21,3 +21,10 @@
 |10/4/2016|1:00|5:00|4|Setup local MySQL database with Mick and connected DarkRift server to it|34|
 |10/8/2016|12:00|3:30|3.5|Testing DarkRift MySQL database plugin|37.5|
 |10/9/2016|9:30|10:00|.5|Fixed DarkRift assembly error during build|38|
+|10/10/2016|10:00|10:30|.5|Sprint 1 Demo video|38.5|
+|10/13/2016|11:00|12:00|1|Research GitMerge for Unity|39.5|
+|10/15/2016|2:00|3:00|1|Pull together new .gitignore file|40.5|
+|10/16/2016|1:00|4:00|3|Test new .gitignore with Unity in private repo|43.5|
+|10/18/2016|2:00|4:00|2|Update DarkRift server, test new libs|45.5|
+|10/22/2016|5:00|9:00|4|Research and work on DarkRift client connection|49.5|
+|10/23/2016|1:00|3:00|2|Setup the new .gitignore in group project, clean up files|51.5|
