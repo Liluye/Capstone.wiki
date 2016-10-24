@@ -17,3 +17,4 @@
 |10/9|16:30|17:30|1|Redid animations and transitions from earlier in the demo; housekeeping for the sprint report and burndown chart|19.5|
 |10/9|20:30|21:00|.5|Added more to the sprint report|20|
 |10/23|17:00|18:00|1|One enemy added with animations|21|
+|10/24|16:00|18:00|2|Group meeting for Sprint 2|23|
