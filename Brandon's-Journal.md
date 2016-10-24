@@ -14,5 +14,7 @@
 |10/08/2016|4:00PM|6:00PM|2|Implementing first level, researching Unity|18|
 |10/09/2016|1:00PM|5:00PM|4|Redesigning demo, researching unity and git|22|
 |10/10/2016|7:00PM|9:30PM|2.5|Fixing camera, level collisions|24.5|
-|10/24/2016|1:00PM|2:30PM|1.5|Writing new scripts for level puzzles|26|
-|10/24/2016|7:00PM|8:00PM|1|Resolving issues with Git|27|
+|10/23/2016|1:00PM|2:30PM|1.5|Writing new scripts for level puzzles|26|
+|10/23/2016|7:00PM|8:00PM|1|Resolving issues with Git|27|
+|10/24/2016|10:00AM|12:00PM|2|Designing level puzzles|29|
+|10/24/2016|1:00PM|2:00PM|1|Researching Unity scripting|30|
