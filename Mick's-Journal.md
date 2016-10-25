@@ -18,3 +18,4 @@
 |10/23/2016|9:45am|12:45pm|2|Research how to make an inventory system|31|
 |10/24/2016|9:30am|12:30pm|4|Created UI for inventory|35|
 |10/24/2016|4:00pm|6:00pm|2|Group meeting|37|
+|10/25/2016|2:00pm|6:30pm|4.5|Created inventory script, add json.dll file, updated unity|41.5|
