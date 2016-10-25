@@ -16,3 +16,5 @@
 |10/8/2016|11:30am|12:30pm|1|Put together and sent issues email for sprint report|28|
 |10/12/2016|1:00pm|2:00pm|1|Edited sprint 2 report and presentation ideas|29|
 |10/23/2016|9:45am|12:45pm|2|Research how to make an inventory system|31|
+|10/24/2016|9:30am|12:30pm|4|Created UI for inventory|35|
+|10/24/2016|4:00pm|6:00pm|2|Group meeting|37|
