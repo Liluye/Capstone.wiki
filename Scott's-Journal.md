@@ -10,5 +10,5 @@
 |10/05|11:00PM|11:30PM|0.5|Added item sprites to repo|16.5|
 |10/22|3:00PM|5:00PM|2|Worked on item animations|18.5|
 |10/23|6:00PM|8:00PM|2|Worked on item animations|20.5|
-
+|10/24|4:00PM|6:00PM|2|Group meeting|22.5|
 
