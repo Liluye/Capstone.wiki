@@ -19,3 +19,4 @@
 |10/24/2016|9:30am|12:30pm|4|Created UI for inventory|35|
 |10/24/2016|4:00pm|6:00pm|2|Group meeting|37|
 |10/25/2016|2:00pm|6:30pm|4.5|Created inventory script, add json.dll file, updated unity|41.5|
+|10/26/2016|1:30pm|3:00pm|1.5|Worked on inventory script, added json data|43|
