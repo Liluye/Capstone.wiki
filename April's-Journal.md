@@ -29,3 +29,5 @@
 |10/22/2016|5:00|9:00|4|Research and work on DarkRift client connection|49.5|
 |10/23/2016|1:00|3:00|2|Setup the new .gitignore in group project, clean up files|51.5|
 |10/24/2016|4:00|6:00|2|Group meeting|53.5|
+|10/26/2016|2:00|3:00|1|Basic connection of client to server|54.5|
+|10/27/2016|3:00|7:00|4|ClientConnector server plugin and first attempt to send data|58.5|
