@@ -20,3 +20,4 @@
 |10/24/2016|4:00pm|6:00pm|2|Group meeting|37|
 |10/25/2016|2:00pm|6:30pm|4.5|Created inventory script, add json.dll file, updated unity|41.5|
 |10/26/2016|1:00pm|3:00pm|2.0|Worked on inventory script, added json data|43|
+|10/27/2016|2:00pm|5:30pm|3.5|Worked on inventory script, added functionality to pull image by name|46.5|
