@@ -18,3 +18,6 @@
 |10/23/2016|7:00PM|8:00PM|1|Resolving issues with Git|27|
 |10/24/2016|10:00AM|12:00PM|2|Designing level puzzles|29|
 |10/24/2016|1:00PM|2:00PM|1|Researching Unity scripting|30|
+|10/25/2016|3:00PM|4:00PM|1|Working on Unity camera|31
+|10/26/2016|1:00PM|3:00PM|2|Communicating with group and planning week's work|33|
+|10/28/2016|10:00AM|12:00PM|Implementing planned changes to demo level|35|
