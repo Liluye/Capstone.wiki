@@ -19,3 +19,4 @@
 |10/23|17:00|18:00|1|One enemy added with animations|21|
 |10/24|16:00|18:00|2|Group meeting for Sprint 2|23|
 |10/25|21:30|22:30|1|Started to implement some minor enemy AI|24|
+|10/28|13:00|14:00|1|Updated Enemy script; added reset on collision|25|
