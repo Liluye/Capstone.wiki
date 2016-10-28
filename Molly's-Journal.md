@@ -20,3 +20,4 @@
 |10/24|16:00|18:00|2|Group meeting for Sprint 2|23|
 |10/25|21:30|22:30|1|Started to implement some minor enemy AI|24|
 |10/28|13:00|14:00|1|Updated Enemy script; added reset on collision|25|
+|10/28|17:30|19:30|2|Updated enemy AI (enemy now moves toward the player when in the same room); added player as a prefab; smoothed out transitions between walking animations|27|
