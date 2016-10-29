@@ -12,5 +12,5 @@
 |10/23|6:00PM|8:00PM|2|Worked on item animations|20.5|
 |10/24|4:00PM|6:00PM|2|Group meeting|22.5|
 |10/26|8:30PM|11:00PM|2.5|Finished boomerang animation, began integration with character|25|
-|10/26|10:30AM|2:30PM|4|Minor boomerang work, bomb animation and colliders|29|
+|10/29|10:30AM|2:30PM|4|Minor boomerang work, bomb animation and colliders|29|
 
