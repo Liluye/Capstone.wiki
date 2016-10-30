@@ -32,8 +32,11 @@
 * Figure out how to fix is at what point the enemy resets when the player leaves the room.
 
 #####Scott
-* Unforeseen time requirements
-* Things such as boomerang needing linear interpolation to allow for the correct path to its destination, suppressed collision on bombs (before explosion) and integrating these with the character proved to cause issues. 
+* Underestimation on time requirements
+* Difficulties on several aspects such as such as 
+- Figuring out linear interpolation to allow for the correct boomerang movement path
+- Suppressed collision on bombs (before explosion) and re-triggering collision detection for a split second before destroying the object
+- Integrating everything with the character
 
 ####Projected Progress:
 * We under estimated the time we needed to finish the tasks for sprint two so we will be finishing working on those tasks and then continuing onto the tasks that we had planned for sprint three.
@@ -47,6 +50,7 @@
 ####Updated Burndown Chart:
 
 ####Demos:
+[Items Demo](https://www.youtube.com/watch?v=49_fK-lhbzk)
 
 ####Conclusion:
 We feel like we are still working well as a team. For this sprint we came across more issues and under estimated times more so we didn't get everything completed that we wanted completed. We will finish the issues from sprint two before moving onto items for sprint three. Integration seems to be one of the more difficult things we are coming across but we have time set aside between sprint three and the final report to make sure everything gets integrated.
