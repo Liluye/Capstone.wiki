@@ -19,5 +19,7 @@
 |10/23|17:00|18:00|1|One enemy added with animations|21|
 |10/24|16:00|18:00|2|Group meeting for Sprint 2|23|
 |10/25|21:30|22:30|1|Started to implement some minor enemy AI|24|
-|10/28|13:00|14:00|1|Updated Enemy script; added reset on collision|25|
-|10/28|17:30|19:30|2|Updated enemy AI (enemy now moves toward the player when in the same room); added player as a prefab; smoothed out transitions between walking animations|27|
+|10/26|21:00|22:30|1.5|Researched possibilities for implementing enemies|25.5|
+|10/28|13:00|14:00|1|Updated Enemy script; added reset on collision|26.5|
+|10/28|17:30|19:30|2|Updated enemy AI (enemy now moves toward the player when in the same room); added player as a prefab; smoothed out transitions between walking animations|28.5|
+|10/30|10:30|11:00|.5|Communications & burndown chart work|29|
