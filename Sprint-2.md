@@ -3,12 +3,12 @@
 ####Progress Reflection:
 * Sprint 2 went well overall. The team as a whole did not accomplish everything we set out to accomplish for this sprint. Some of the items on our sprint log took longer than expected.
 * As a team we are still working well together and everyone is willing to attend meetings and everyone is on time and present for them.
-* We are still struggling with implementation. No one is knows how to integrate the project together and everyone is trying to finish their individual sections that we have not put in the effort yet to integrate it all. 
-* The inventory system is taking a lot longer than was anticipated.
-* The Darkrift server system is more complicated than initially thought.
+* We are still struggling with implementation. No one is knows how to integrate the project together and everyone is trying to finish their individual sections that we have not put in the effort yet to integrate it all. We did research how Unity projects are implemented in a professional setting where many developers are working on it together. Based on that research we are using less scenes and more prefabs, trying to make packages of prefabs that can be pulled together with more ease.
+* The inventory system is taking a lot longer than was anticipated, we didn't understand everything that would be needed to implement an inventory.
+* The amount of work necessary to get the DarkRift server and Unity client communicating was more than anticipated. This means that it is not yet performing a database query, and sending the data to the client like initially planned.
 * The following is what has been completed and/or worked on this sprint:
- * Darkrift Server - 
- * Inventory - [json database](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/StreamingAssets/Items.json) [Item database](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/ItemDatabase.cs) [Inventory](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/Inventory.cs)
+ * Darkrift Server - [ClientConnector plugin, ](https://github.com/Liluye/Capstone/blob/master/DarkRift/ClientConnector.cs) [NetworkManager script](https://github.com/Liluye/Capstone/blob/master/Network/Assets/network/scripts/NetworkManager.cs)
+ * Inventory - [json database, ](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/StreamingAssets/Items.json) [Item database, ](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/ItemDatabase.cs) [Inventory](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/Inventory.cs)
  * Item mechanics
  * Level Creation and design
  * Enemy and simple enemy AI
@@ -16,9 +16,9 @@
 ####Problems Encountered:
 
 #####April
-* Because of the default settings for Darkrift server, had to write a plugin for the server to what we wanted and overwrite the defaults.
- * Communicate directly to the server and have the server communicate with the database.
-
+* The default setting for DarkRift server does not allow for communication directly with the server. Instead it is used to take in information from one client and send it to all the clients. A plugin had to be written so that the server intercepts the data, decodes it, and makes a database query instead.
+* The main issue with getting the client and server to communicate is there are two DarkRift API's, one is for the server and the other is for the client. There are completely different classes and methods in each, so getting them to understand each other can be difficult.
+* Since DarkRift is a project with only one developer designed for Unity only, there aren't many code examples available to work off of. It is nice that there is a very active community or I would be in trouble.
 #####Brandon
 
 #####Mick
@@ -55,8 +55,10 @@
 
 ####Demos:
 [Items Demo](https://www.youtube.com/watch?v=49_fK-lhbzk)
+
 [Network Demo](https://youtu.be/jFex-5Z3JdI)
-[Inventory Demo]()
+
+[Inventory Demo](https://youtu.be/W_I0xkDDxZY)
 
 ####Conclusion:
 We feel like we are still working well as a team. For this sprint we came across more issues and under estimated times more so we didn't get everything completed that we wanted completed. We will finish the issues from sprint two before moving onto items for sprint three. Integration seems to be one of the more difficult things we are coming across but we have time set aside between sprint three and the final report to make sure everything gets integrated.
