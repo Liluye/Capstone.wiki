@@ -1,17 +1,52 @@
-###Sprint 2 report for The Adventures of Baldric(Prepared by Mick Lautenbach)
+###Sprint 2 report for The Adventures of Baldric (Prepared by Mick Lautenbach)
 
 ####Progress Reflection:
+* Sprint 2 went well overall. The team as a whole did not accomplish everything we set out to accomplish for this sprint. Some of the items on our sprint log took longer than expected.
+* As a team we are still working well together and everyone is willing to attend meetings and everyone is on time and present for them.
+* We are still struggling with implementation. No one is knows how to integrate the project together and everyone is trying to finish their individual sections that we have not put in the effort yet to integrate it all. 
+* The inventory system is taking a lot longer than was anticipated.
+* The Darkrift server system is more complicated than initially thought.
+* The following is what has been completed and/or worked on this sprint:
+ * Darkrift Server - 
+ * Inventory - [json database](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/StreamingAssets/Items.json) [Item database](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/ItemDatabase.cs) [Inventory](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/Script/Inventory.cs)
+ * Item mechanics
+ * Level Creation and design
+ * Enemy and simple enemy AI
 
 ####Problems Encountered:
 
+#####April
+* Because of the default settings for Darkrift server, had to write a plugin for the server to what we wanted and overwrite the defaults.
+ * Communicate directly to the server and have the server communicate with the database.
+
+#####Brandon
+
 #####Mick
+* Deciding how to implement the inventory system. IE what datatypes to use.
+* Setting up the UI and hierarchy correctly and calling them correctly to ensure items went into item slots. Calling the correct parents and children at the correct time.
 * Had issue of converting json data to correct object type. After multiple hours found out it was due to a missing quote in the .json database file.
+ * [json database](https://github.com/Liluye/Capstone/blob/master/Inventory/Assets/inventory/StreamingAssets/Items.json)
 * Had difficulties figuring out how to ensure correct image went into the correct inventory slot. 
 
+#####Molly
+* Figure out how to fix is at what point the enemy resets when the player leaves the room.
+
+#####Scott
+* Unforeseen time requirements
+* Things such as boomerang needing linear interpolation to allow for the correct path to its destination, suppressed collision on bombs (before explosion) and integrating these with the character proved to cause issues. 
+
 ####Projected Progress:
+* We under estimated the time we needed to finish the tasks for sprint two so we will be finishing working on those tasks and then continuing onto the tasks that we had planned for sprint three.
+* For Sprint Three, we will be working on the following:
+ * Finish Inventory System
+ * Finish Networking System
+ * Character and Enemy Health Bars
+ * Game and Graphic sounds
+ * Improving upon AI
 
 ####Updated Burndown Chart:
 
 ####Demos:
 
 ####Conclusion:
+We feel like we are still working well as a team. For this sprint we came across more issues and under estimated times more so we didn't get everything completed that we wanted completed. We will finish the issues from sprint two before moving onto items for sprint three. Integration seems to be one of the more difficult things we are coming across but we have time set aside between sprint three and the final report to make sure everything gets integrated.
