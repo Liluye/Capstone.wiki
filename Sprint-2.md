@@ -33,10 +33,10 @@
 
 #####Scott
 * Underestimation on time requirements
-* Difficulties on several aspects such as such as 
-- Figuring out linear interpolation to allow for the correct boomerang movement path
-- Suppressed collision on bombs (before explosion) and re-triggering collision detection for a split second before destroying the object
-- Integrating everything with the character
+* Difficulties on several aspects such as such as:
+ * Figuring out linear interpolation to allow for the correct boomerang movement path
+ * Suppressed collision on bombs (before explosion) and re-triggering collision detection for a split second before destroying the object
+ * Integrating everything with the character
 
 ####Projected Progress:
 * We under estimated the time we needed to finish the tasks for sprint two so we will be finishing working on those tasks and then continuing onto the tasks that we had planned for sprint three.
