@@ -30,6 +30,9 @@
 
 #####Molly
 * Figure out how to fix is at what point the enemy resets when the player leaves the room.
+* Integrating each team member's parts of the project with everyone else's
+ * Understanding prefabs
+ * GitHub issues (having to go back and redo parts of the project I'd already done)
 
 #####Scott
 * Underestimation on time requirements
@@ -48,6 +51,7 @@
  * Improving upon AI
 
 ####Updated Burndown Chart:
+![Sprint 2 Burndown Chart](https://cloud.githubusercontent.com/assets/15160685/19840163/e7aaa818-9ec6-11e6-9ae5-ad643b3ff1e8.PNG)
 
 ####Demos:
 [Items Demo](https://www.youtube.com/watch?v=49_fK-lhbzk)
