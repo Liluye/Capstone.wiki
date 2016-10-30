@@ -23,3 +23,4 @@
 |10/28|13:00|14:00|1|Updated Enemy script; added reset on collision|26.5|
 |10/28|17:30|19:30|2|Updated enemy AI (enemy now moves toward the player when in the same room); added player as a prefab; smoothed out transitions between walking animations|28.5|
 |10/30|10:30|11:00|.5|Communications & burndown chart work|29|
+|10/30|17:00|17:30|.5|Worked on issues for sprint report; updated burndown chart and added it to the report|29.5|
