@@ -31,3 +31,4 @@
 |10/24/2016|4:00|6:00|2|Group meeting|53.5|
 |10/26/2016|2:00|3:00|1|Basic connection of client to server|54.5|
 |10/27/2016|3:00|7:00|4|ClientConnector server plugin and first attempt to send data|58.5|
+|10/30/2016|4:00|6:00|2|Server to client, client to server data transfer and demo video|60.5|
