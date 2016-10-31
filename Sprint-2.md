@@ -19,8 +19,12 @@
 * The default setting for DarkRift server does not allow for communication directly with the server. Instead it is used to take in information from one client and send it to all the clients. A plugin had to be written so that the server intercepts the data, decodes it, and makes a database query instead.
 * The main issue with getting the client and server to communicate is there are two DarkRift API's, one is for the server and the other is for the client. There are completely different classes and methods in each, so getting them to understand each other can be difficult.
 * Since DarkRift is a project with only one developer designed for Unity only, there aren't many code examples available to work off of. It is nice that there is a very active community or I would be in trouble.
-#####Brandon
 
+#####Brandon
+ * Unity's built-in physics engine was a hassle at first, but with simple scripting everything came together nicely.
+ * Implementing level puzzles that use items was similarly easier than anticipated.
+ * I learned how to use the Git shell commands on Windows because difficulties with the GitHub interface wasted time.
+ * 
 #####Mick
 * Deciding how to implement the inventory system. IE what datatypes to use.
 * Setting up the UI and hierarchy correctly and calling them correctly to ensure items went into item slots. Calling the correct parents and children at the correct time.
