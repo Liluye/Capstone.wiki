@@ -66,5 +66,7 @@
 
 [Enemy Demo](https://www.youtube.com/watch?v=5K3rKmSqyGs)
 
+[Level Puzzles Demo](https://youtu.be/az5-g6nLUIk)
+
 ####Conclusion:
 We feel like we are still working well as a team. For this sprint we came across more issues and under estimated times more so we didn't get everything completed that we wanted completed. We will finish the issues from sprint two before moving onto items for sprint three. Integration seems to be one of the more difficult things we are coming across but we have time set aside between sprint three and the final report to make sure everything gets integrated.
