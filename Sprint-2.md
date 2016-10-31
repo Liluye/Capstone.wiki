@@ -24,7 +24,7 @@
  * Unity's built-in physics engine was a hassle at first, but with simple scripting everything came together nicely.
  * Implementing level puzzles that use items was similarly easier than anticipated.
  * I learned how to use the Git shell commands on Windows because difficulties with the GitHub interface wasted time.
- * 
+
 #####Mick
 * Deciding how to implement the inventory system. IE what datatypes to use.
 * Setting up the UI and hierarchy correctly and calling them correctly to ensure items went into item slots. Calling the correct parents and children at the correct time.
