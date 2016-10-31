@@ -55,7 +55,7 @@
  * Improving upon AI
 
 ####Updated Burndown Chart:
-![Sprint 2 Burndown Chart](https://cloud.githubusercontent.com/assets/15160685/19840163/e7aaa818-9ec6-11e6-9ae5-ad643b3ff1e8.PNG)
+![s2_burndownnew](https://cloud.githubusercontent.com/assets/15160685/19869652/9f639516-9f83-11e6-8164-d288bdf5e3e9.PNG)
 
 ####Demos:
 [Items Demo](https://www.youtube.com/watch?v=49_fK-lhbzk)
