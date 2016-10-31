@@ -21,3 +21,4 @@
 |10/25/2016|3:00PM|4:00PM|1|Working on Unity camera|31
 |10/26/2016|1:00PM|3:00PM|2|Communicating with group and planning week's work|33|
 |10/28/2016|10:00AM|12:00PM|Implementing planned changes to demo level|35|
+|10/30/2016|12:00PM|6:00PM|Implementing item-based puzzles and finalizing sample puzzles|41|
