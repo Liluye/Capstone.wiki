@@ -22,3 +22,4 @@
 |10/26/2016|1:00pm|3:00pm|2.0|Worked on inventory script, added json data|43|
 |10/27/2016|2:00pm|5:30pm|3.5|Worked on inventory script, added functionality to pull image by name|46.5|
 |10/30/2106|12:00pm|2:00pm|2|Created Spring 2 Report|48.5|
+|11/4/2016|12:30pm|5:30pm|5|3.5 Worked on stacking items, 1.5 worked on drag and drop|53.5|
