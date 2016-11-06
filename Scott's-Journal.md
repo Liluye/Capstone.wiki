@@ -15,5 +15,6 @@
 |10/29|10:30AM|2:30PM|4|Minor boomerang work, bomb animation and colliders|29|
 |10/30|11:00AM|3:30PM|4.5|Integrated the boomerang and the bomb with the player, set up scene for demo video|33.5|
 |10/30|3:30PM|4:30PM|1|Created and uploaded demo video to Youtube|34.5|
+|11/05|10:00PM|12:30AM|2.5|Worked on grappling hook functionality|37|
 
 
