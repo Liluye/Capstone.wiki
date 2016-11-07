@@ -25,3 +25,4 @@
 |10/30|10:30|11:00|.5|Communications & burndown chart work|30|
 |10/30|17:00|17:30|.5|Worked on issues for sprint report; updated burndown chart and added it to the report|30.5|
 |10/30|20:30|21:30|1|Downloaded and installed screen recorder; recorded demo for enemy AI; uploaded to YouTube and added to sprint report|31.5|
+|11/6|16:00|17:30|1.5|Looked more into options for AI; found other ways to implement it|33|
