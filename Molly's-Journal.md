@@ -27,3 +27,4 @@
 |10/30|20:30|21:30|1|Downloaded and installed screen recorder; recorded demo for enemy AI; uploaded to YouTube and added to sprint report|31.5|
 |11/6|16:00|17:30|1.5|Looked more into options for AI; found other ways to implement it|33|
 |11/7|18:00|19:00|1|Added a second enemy type (Zombie)|34|
+|11/9|16:00|18:00|2|Group integration meeting|36|
