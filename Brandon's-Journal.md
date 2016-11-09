@@ -22,3 +22,4 @@
 |10/26/2016|1:00PM|3:00PM|2|Communicating with group and planning week's work|33|
 |10/28/2016|10:00AM|12:00PM|2|Implementing planned changes to demo level|35|
 |10/30/2016|12:00PM|6:00PM|6|Implementing item-based puzzles and finalizing sample puzzles|41|
+|11/09/2016|12:00PM|2:00PM|2|Implementing grappling hook|43|
