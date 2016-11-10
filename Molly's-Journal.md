@@ -28,3 +28,4 @@
 |11/6|16:00|17:30|1.5|Looked more into options for AI; found other ways to implement it|33|
 |11/7|18:00|19:00|1|Added a second enemy type (Zombie)|34|
 |11/9|16:00|18:00|2|Group integration meeting|36|
+|11/9|20:00|21:00|1|Added random movement for rat enemy and began to update skeleton movement|37|
