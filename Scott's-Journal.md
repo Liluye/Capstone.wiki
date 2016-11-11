@@ -18,5 +18,5 @@
 |11/05|10:00PM|12:30AM|2.5|Worked on grappling hook functionality|37|
 |11/06|10:00AM|2:30PM|4.5|Worked on grappling hook functionality|41.5|
 |11/06|4:00PM|6:30PM|2.5|Worked on grappling hook functionality|44|
-
+|11/09|4:00PM|6:00PM|2|Group meeting|46.5|
 
