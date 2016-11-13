@@ -23,3 +23,4 @@
 |10/28/2016|10:00AM|12:00PM|2|Implementing planned changes to demo level|35|
 |10/30/2016|12:00PM|6:00PM|6|Implementing item-based puzzles and finalizing sample puzzles|41|
 |11/09/2016|12:00PM|2:00PM|2|Implementing grappling hook|43|
+|11/12/2016|1:00PM|3:30PM|2.5|Cleaning up project files, attempting to fix item-based puzzle scripting|45.5|
