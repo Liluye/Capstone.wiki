@@ -25,7 +25,7 @@
  * Implementing the note system which allows players to leave hints for future players.
  * Minor changes to the levels including prettying up and ensuring a reasonable difficulty through both puzzles and enemies.
  * Integrating weapons with the inventory system and allowing for players to drop them for future players.
- * Hit point system for both player and enemies
+ * Hit point system for enemies
  * Final debugging and testing.
  * User acceptance testing.
 
