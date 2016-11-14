@@ -34,7 +34,7 @@
 
 ####Demos:
 * [Network Demo](https://www.youtube.com/watch?v=sry3luFQhLk)
-* [Level Demo](https://youtu.be/CFxyEHcRfnM)
+* [Level Demo](https://www.youtube.com/watch?v=WNWPK2LzMGM)
 
 ####Conclusion:
 Despite any setbacks we may have had, our group as a whole still feels we are on pace to complete the project as planned.    The final few tasks seem fairly straight forward and we plan to show you a completed version of The Adventures of Baldric at the completion of this course.
