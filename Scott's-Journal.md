@@ -20,4 +20,4 @@
 |11/06|4:00PM|6:30PM|2.5|Worked on grappling hook functionality|44|
 |11/09|4:00PM|6:00PM|2|Group meeting|46.5|
 |11/11|8:30PM|12:00AM|3.5|Touched up grappling hook and boomerang, created sword attack|50|
-
+|11/13|10:30PM|12:00AM|1.5|Prepared sprint three report|51.5|
