@@ -24,3 +24,5 @@
 |10/30/2016|12:00PM|6:00PM|6|Implementing item-based puzzles and finalizing sample puzzles|41|
 |11/09/2016|12:00PM|2:00PM|2|Implementing grappling hook|43|
 |11/12/2016|1:00PM|3:30PM|2.5|Cleaning up project files, attempting to fix item-based puzzle scripting|45.5|
+|11/13/2016|1:00PM|5:00PM|4|Finished grappling hook and player scripting|49.5|
+|11/14/2016|9:00AM|11:00AM|2|Implemented health and invulnerability system|51.5|
