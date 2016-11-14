@@ -32,3 +32,4 @@
 |11/10|15:00|16:30|1.5|Fixed rat movement and began to add some form of enemy health; researched enemy shooting AI for skeleton|38.5|
 |11/11|16:30|17:30|1|More research for enemy AI|39.5|
 |11/13|16:00|17:00|1|Continued working on AI for various enemies|40.5|
+|11/13|18:30|21:30|3|Finished adding skeleton shooting functionality; organized enemy scripts; end of sprint communications|43.5|
