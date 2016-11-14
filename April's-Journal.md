@@ -36,3 +36,6 @@
 |11/8/2016|1:00|3:00|2|Server query database, packs data, and sends|63.5|
 |11/9/2016|4:00|6:00|2|Group meeting|65.5|
 |11/10/2016|2:00|6:00|4|Stuck, client ondata event won't recognize packet as data|69.5|
+|11/11/2016|5:00|7:00|2|Client's ondata event triggers, issue with spawning items in level|71.5|
+|11/13/2016|2:00|6:00|4|Items spawning in level, onquit event sends item data to database|75.5|
+|11/13/2016|7:00|8:00|1|Looping background music|76.5|
