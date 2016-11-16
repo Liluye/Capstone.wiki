@@ -30,7 +30,7 @@
  * User acceptance testing.
 
 ####Updated Burndown Chart:
-![sprint3_burndown](https://cloud.githubusercontent.com/assets/15160685/20272756/e469e15e-aa5c-11e6-9bab-073010bda867.PNG)
+![s3_burndown](https://cloud.githubusercontent.com/assets/15160685/20329907/24550458-ab69-11e6-8a58-bf69eb3dea1e.PNG)
 
 ####Demos:
 * [Network Demo](https://www.youtube.com/watch?v=sry3luFQhLk)
