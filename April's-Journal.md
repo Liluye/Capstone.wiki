@@ -39,3 +39,5 @@
 |11/11/2016|5:00|7:00|2|Client's ondata event triggers, issue with spawning items in level|71.5|
 |11/13/2016|2:00|6:00|4|Items spawning in level, onquit event sends item data to database|75.5|
 |11/13/2016|7:00|8:00|1|Looping background music|76.5|
+|11/21/2016|6:00|8:00|2|Setup network and client for outside connections and tested|78.5|
+|11/23/2016|3:00|5:00|2|Client now filters items that are spawned at beginning and weren't picked up, so they won't go back to DB|80.5|
