@@ -25,4 +25,5 @@
 |11/4/2016|12:30pm|5:30pm|5|3.5 Worked on stacking items, 1.5 worked on drag and drop|53.5|
 |11/6/2016|9:00am|11:00am|2|Worked on drag and drop|55.5|
 |11/10/2016|4:00pm|6:00pm|2.5|Group meeting for integration, .5 hours for requesting conference rooms and emails|58|
-|11/11/2016|10:00am|12:30|2.5|Fixed the sizing issue of the inventory system that occurred during integration|60.5| 
+|11/11/2016|10:00am|12:30pm|2.5|Fixed the sizing issue of the inventory system that occurred during integration|60.5|
+|11/27/2016|11:00am|2:30pm|3.5|Updated items db, added item sprites, updated items|64|
