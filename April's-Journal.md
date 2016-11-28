@@ -43,3 +43,4 @@
 |11/23/2016|3:00|5:00|2|Client now filters items that are spawned at beginning and weren't picked up, so they won't go back to DB|80.5|
 |11/26/2016|4:00|6:00|2|Added sound effects for items|82.5|
 |11/26/2016|6:00|8:30|2.5|Created a GUI interface for reading and writing notes|85|
+|11/27/2016|4:00|8:30|4.5|Scripted opening/closing note interface and sending notes to DB, added game pause when note is open|89.5|
