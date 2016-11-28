@@ -27,3 +27,4 @@
 |11/10/2016|4:00pm|6:00pm|2.5|Group meeting for integration, .5 hours for requesting conference rooms and emails|58|
 |11/11/2016|10:00am|12:30pm|2.5|Fixed the sizing issue of the inventory system that occurred during integration|60.5|
 |11/27/2016|11:00am|2:30pm|3.5|Updated items db, added item sprites, updated items|64|
+|11/28/2016|1:00pm|3:00pm|2|Worked on drag and drop|66|
