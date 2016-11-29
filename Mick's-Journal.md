@@ -28,3 +28,4 @@
 |11/11/2016|10:00am|12:30pm|2.5|Fixed the sizing issue of the inventory system that occurred during integration|60.5|
 |11/27/2016|11:00am|2:30pm|3.5|Updated items db, added item sprites, updated items|64|
 |11/28/2016|1:00pm|3:00pm|2|Worked on drag and drop|66|
+|11/29/2016|2:00pm|4:30pm|2.5|Finished drag and drop, added item swapping|68|
