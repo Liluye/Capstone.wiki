@@ -26,3 +26,4 @@
 |11/12/2016|1:00PM|3:30PM|2.5|Cleaning up project files, attempting to fix item-based puzzle scripting|45.5|
 |11/13/2016|1:00PM|5:00PM|4|Finished grappling hook and player scripting|49.5|
 |11/14/2016|9:00AM|11:00AM|2|Implemented health and invulnerability system|51.5|
+|11/28/2016|10:00AM|12:00AM|2|Obtaining graphics for finalizations|53.5|
