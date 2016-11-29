@@ -21,5 +21,5 @@
 |11/09|4:00PM|6:00PM|2|Group meeting|46.5|
 |11/11|8:30PM|12:00AM|3.5|Touched up grappling hook and boomerang, created sword attack|50|
 |11/13|10:30PM|12:00AM|1.5|Prepared sprint three report|51.5|
-|11/28|9:00PM|10:00AM|1.0|Fixed various item issues on level1 project|52.5|
-|11/28|10:00PM|12:00AM|2.0|Worked on secret level|54.5|
+|11/28|9:00PM|10:00PM|1|Fixed various item issues on level1 project|52.5|
+|11/28|10:00PM|12:00AM|2|Worked on secret level|54.5|
