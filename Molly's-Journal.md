@@ -34,3 +34,4 @@
 |11/13|16:00|17:00|1|Continued working on AI for various enemies|40.5|
 |11/13|18:30|21:30|3|Finished adding skeleton shooting functionality; organized enemy scripts; end of sprint communications|43.5|
 |11/15|19:00|19:30|.5|Updated burndown chart in report and re-recorded demo video; various communications with group|44|
+|11/29|18:30|20:00|1.5|Commented enemy scripts|45.5|
