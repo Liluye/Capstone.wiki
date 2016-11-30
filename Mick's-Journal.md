@@ -29,3 +29,4 @@
 |11/27/2016|11:00am|2:30pm|3.5|Updated items db, added item sprites, updated items|64|
 |11/28/2016|1:00pm|3:00pm|2|Worked on drag and drop|66|
 |11/29/2016|2:00pm|4:30pm|2.5|Finished drag and drop, added item swapping|68.5|
+|11/30/2016|4:00pm|6:00pm|2|Final group meeting|70.5|
