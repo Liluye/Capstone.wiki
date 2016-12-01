@@ -23,3 +23,5 @@
 |11/13|10:30PM|12:00AM|1.5|Prepared sprint three report|51.5|
 |11/28|9:00PM|10:00PM|1|Fixed various item issues on level1 project|52.5|
 |11/28|10:00PM|12:00AM|2|Worked on secret level|54.5|
+|11/30|4:00PM|6:00PM|2|Group meeting|56.5|
+|11/30|8:30PM|11:30PM|3|Worked on inventory highlighting and weapon swapping|59.5|
