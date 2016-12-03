@@ -26,3 +26,4 @@
 |11/30|4:00PM|6:00PM|2|Group meeting|56.5|
 |11/30|8:30PM|11:30PM|3|Worked on inventory highlighting and weapon swapping|59.5|
 |12/02|9:30PM|12:00AM|2.5|Finished secret level|62|
+|12/03|12:00AM|1:00AM|1|Moved secret level over to primary project, housecleaning on folders in repo|63|
