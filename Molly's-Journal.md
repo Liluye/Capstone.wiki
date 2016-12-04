@@ -38,4 +38,4 @@
 |11/30|11:00|11:30|.5|Started commenting player script|46|
 |11/30|16:00|18:00|2|Final sprint group meeting (integration and bug testing)|48|
 |12/3|18:00|20:00|2|Communications, burndown chart work, commenting and formatting scripts|50|
-|12/4|17:30|??:??|?|Finishing commenting scripts|??|
+|12/4|17:30|19:00|1.5|Commenting item and inventory scripts|51.5|
