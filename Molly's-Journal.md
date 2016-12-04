@@ -37,4 +37,4 @@
 |11/29|18:30|20:00|1.5|Commented enemy scripts|45.5|
 |11/30|11:00|11:30|.5|Started commenting player script|46|
 |11/30|16:00|18:00|2|Final sprint group meeting (integration and bug testing)|48|
-|12/3|18:00|??|?|Communications, burndown chart work, final presentation work, commenting and formatting scripts|??|
+|12/3|18:00|20:00|2|Communications, burndown chart work, commenting and formatting scripts|50|
