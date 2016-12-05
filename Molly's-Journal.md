@@ -40,3 +40,4 @@
 |12/3|18:00|20:00|2|Communications, burndown chart work, commenting and formatting scripts|50|
 |12/4|17:30|19:00|1.5|Commenting item and inventory scripts|51.5|
 |12/4|19:00|20:30|1.5|Final presentation work|53|
+|12/4|20:30|??:??|?|Finished commenting scripts|??|
