@@ -42,3 +42,4 @@
 |12/4|19:00|20:30|1.5|Final presentation work|53|
 |12/4|20:30|21:00|.5|Finished commenting scripts|53.5|
 |12/4|22:00|22:30|.5|More work on presentation; group communications|54|
+|12/5|17:00|17:30|.5|Started working on the final report|54.5|
