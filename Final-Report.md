@@ -4,18 +4,31 @@
 ### Final Report for The Adventures of Baldric
 
 #### Abstract
-
+A 200-300 word statement highlighting the functionality and major components of your system.
 
 #### Introduction
-
+A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
 
 #### Body
-
+The body of the report should have subsections detailing each major component of your system.
 
 #### Software Engineering Code of Ethics and Professional Practice Issues
-
+Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
+From our Prospectus:
++ 1.01. Accept full responsibility for their own work.
++ 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
++ 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
++ 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
++ 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
++ 7.03. Credit fully the work of others and refrain from taking undue credit.
++ 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
++ 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
 #### Teamwork Reflection
+ Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
 
+Overall, we feel that we worked well as a team. We were able to communicate our ideas effectively and work through issues together. During the first three sprints, we chose to use email as our main method of communication outside of in-person meetings. However, during our final sprint, we switched to using Slack, which we wish we had done earlier. By using Slack, it was easier to quickly communicate with one another by sending quick messages rather than entire emails and having to deal with email threads. It was easier to direct messages toward one specific group member and still have everyone else see it without having to send a Reply All as an email.
+As a team, we had trouble with GitHub due to issues with Unity during the first sprint. Along with GitHub problems, for most of the semester we were working in different projects and scenes within Unity, which made it harder to combine our parts into a completed project at the end of each sprint. We eventually overcame this and used our group meetings as an opportunity to integrate the different pieces of the project we were working on.
 
 #### Conclusion
+State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone?
