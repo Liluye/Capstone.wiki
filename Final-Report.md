@@ -1,4 +1,5 @@
 [Final Demo](https://www.youtube.com/watch?v=kZKEpqzUVI0)
+
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
 ### Final Report for The Adventures of Baldric
@@ -28,6 +29,7 @@ From our Prospectus:
  Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
 
 Overall, we feel that we worked well as a team. We were able to communicate our ideas effectively and work through issues together. During the first three sprints, we chose to use email as our main method of communication outside of in-person meetings. However, during our final sprint, we switched to using Slack, which we wish we had done earlier. By using Slack, it was easier to quickly communicate with one another by sending quick messages rather than entire emails and having to deal with email threads. It was easier to direct messages toward one specific group member and still have everyone else see it without having to send a Reply All as an email.
+
 As a team, we had trouble with GitHub due to issues with Unity during the first sprint. Along with GitHub problems, for most of the semester we were working in different projects and scenes within Unity, which made it harder to combine our parts into a completed project at the end of each sprint. We eventually overcame this and used our group meetings as an opportunity to integrate the different pieces of the project we were working on.
 
 #### Conclusion
