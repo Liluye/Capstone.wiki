@@ -27,3 +27,5 @@
 |11/30|8:30PM|11:30PM|3|Worked on inventory highlighting and weapon swapping|59.5|
 |12/02|9:30PM|12:00AM|2.5|Finished secret level|62|
 |12/03|12:00AM|1:00AM|1|Moved secret level over to primary project, housecleaning on folders in repo|63|
+|12/04|4:00PM|8:00PM|4|Made minor edits to level, added a puzzle, fixed several occurrences of layer issues|67|
+|12/04|8:00PM|11:00PM|3|Lots of communication on slack, recorded demo video (failed the final stage numerous times, had to video edit in a successful attempt, yeah I suck at my own game...), slight modifications to presentation slideshow|70|
