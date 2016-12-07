@@ -19,7 +19,9 @@ From our Prospectus:
 + 1.01. Accept full responsibility for their own work.
 
 + 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
-At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game.
+
+At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game. Included in functionality we had to scale back on is item dropping and picking up and creating multiple levels at increasing difficulty.
+
 + 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 + 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 + 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
