@@ -25,35 +25,35 @@ Our team created a division of labor in the beginning of the semester in order t
 
 At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game. Included in functionality we had to scale back on is item dropping and picking up and creating multiple levels at increasing difficulty.
 
-+ 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+#### 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 
 
 
-+ 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+#### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
 
 
-+ 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+#### 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
 
 Going into the project, none of our team had worked with Unity before, so it was difficult to determine where each member would fit best. For each sprint, we tried to make sure team members would not be stuck doing the same tasks as they had in the previous sprint. This forced us each to learn different parts of the engine, giving us all fairly in-depth experience with Unity 2D.
 
-+ 7.03. Credit fully the work of others and refrain from taking undue credit.
+#### 7.03. Credit fully the work of others and refrain from taking undue credit.
 
 All of the sprites used were freely available from content creators for use in projects such as ours. We also used music from a group member's friend, who gave permission and was credited in our final presentation.
 
-+ 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+#### 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
 
 For each sprint, we switched who was tasked to be the scrum master. This position had the responsibility of putting together the sprint report by collecting information from each team member on how they felt the sprint went. Through this, we were required to document our accomplishments or faults for each sprint, regardless of whether we were the scrum master or not.
 
-+ 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+#### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
 Every team member had the opportunity to work with Unity, a tool which none of us had experience with before this project. It was a valuable learning experience, but also required a lot of research before we could even begin on the game. In our first sprint and some of the time before it, we had to account for time spent learning Unity in our burndown chart calculations. Allowing for this time gave the team the opportunity to learn and prepare for each sprint.
 
-#### Teamwork Reflection
+### Teamwork Reflection
 
 Overall, we feel that we worked well as a team. We were able to communicate our ideas effectively and work through issues together. During the first three sprints, we chose to use email as our main method of communication outside of in-person meetings. However, during our final sprint, we switched to using Slack, which we wish we had done earlier. By using Slack, it was easier to quickly communicate with one another by sending quick messages rather than entire emails and having to deal with email threads. It was easier to direct messages toward one specific group member and still have everyone else see it without having to send a Reply All as an email.
 
 As a team, we had trouble with GitHub due to issues with Unity during the first sprint. Along with GitHub problems, for most of the semester we were working in different projects and scenes within Unity, which made it harder to combine our parts into a completed project at the end of each sprint. We eventually overcame this and used our group meetings as an opportunity to integrate the different pieces of the project we were working on.
 
-#### Conclusion
+### Conclusion
 State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone?
