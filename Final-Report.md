@@ -50,7 +50,6 @@ For each sprint, we switched who was tasked to be the scrum master. This positio
 Every team member had the opportunity to work with Unity, a tool which none of us had experience with before this project. It was a valuable learning experience, but also required a lot of research before we could even begin on the game. In our first sprint and some of the time before it, we had to account for time spent learning Unity in our burndown chart calculations. Allowing for this time gave the team the opportunity to learn and prepare for each sprint.
 
 #### Teamwork Reflection
- Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
 
 Overall, we feel that we worked well as a team. We were able to communicate our ideas effectively and work through issues together. During the first three sprints, we chose to use email as our main method of communication outside of in-person meetings. However, during our final sprint, we switched to using Slack, which we wish we had done earlier. By using Slack, it was easier to quickly communicate with one another by sending quick messages rather than entire emails and having to deal with email threads. It was easier to direct messages toward one specific group member and still have everyone else see it without having to send a Reply All as an email.
 
