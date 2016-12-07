@@ -16,8 +16,10 @@ The body of the report should have subsections detailing each major component of
 #### Software Engineering Code of Ethics and Professional Practice Issues
 Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 From our Prospectus:
-##### 1.01. Accept full responsibility for their own work.
++ 1.01. Accept full responsibility for their own work.
+
 + 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game.
 + 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 + 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 + 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
