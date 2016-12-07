@@ -29,7 +29,7 @@ We tried to split our working time between the four sprints, trying to make the 
 
 #### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
-
+During each sprint, team members were encouraged to thoroughly test their code before we integrated it all together. To do this, for most of the project we worked in different projects to avoid issues between everyone's code. However, by doing this we had to plan time during in-person meetings to integrate code together and test that all the scripts worked with each other without error.
 
 #### 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
 
