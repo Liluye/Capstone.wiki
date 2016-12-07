@@ -2,26 +2,26 @@
 
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
-### Final Report for The Adventures of Baldric
+## Final Report for The Adventures of Baldric
 
-#### Abstract
+### Abstract
 A 200-300 word statement highlighting the functionality and major components of your system.
 
-#### Introduction
+### Introduction
 A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
 
-#### Body
+### Body
 The body of the report should have subsections detailing each major component of your system.
 
-#### Software Engineering Code of Ethics and Professional Practice Issues
+### Software Engineering Code of Ethics and Professional Practice Issues
 
 Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 From our Prospectus:
-+ 1.01. Accept full responsibility for their own work.
+#### 1.01. Accept full responsibility for their own work.
 
 Our team created a division of labor in the beginning of the semester in order to split up work as evenly as possible across the entire group. Each team member worked on their tasks, but we were willing to admit when we were not able to accomplish the task in its entirety and we were willing to ask for help from teammates when we got stuck. 
 
-+ 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+#### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
 At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game. Included in functionality we had to scale back on is item dropping and picking up and creating multiple levels at increasing difficulty.
 
