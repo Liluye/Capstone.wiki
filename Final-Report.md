@@ -62,4 +62,6 @@ State here an objective assessment of lessons learned, major difficulties encoun
 
 Many of the major obstacles we ran into during the course of the project were caused from our inexperience with Unity in the beginning of the semester. During the first sprint, we overestimated how much time would be necessary to complete our initial tasks within Unity and this gave us a false sense of confidence going into the second sprint. We underestimated a few of our tasks during this sprint and had to continue working on them into the next sprint even though this was off schedule. Because of this, we had to reevaluate what we could accomplish with the time we had left.
 
+Another problem we ran into in the beginning of the semester was dealing with GitHub and Unity.
+
 Although we did not completely finish all of our goals, we still managed to create a working game. However, we believe that with more time, we would have been able to accomplish everything we set out to do in the beginning of the semester, giving us the chance to add more functionality and features to the game.
