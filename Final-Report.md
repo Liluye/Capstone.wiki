@@ -25,7 +25,7 @@ At the beginning of the project, our team had the ultimate goal in mind of compl
 
 #### 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
 
-
+We tried to split our working time between the four sprints, trying to make the work load even for each sprint. However, we did not take into account that the third sprint was a week shorter than the other three and we scheduled the most work during that sprint. It would have helped us to have done out time calculations based on how many weeks each sprint spanned, especially as our expect work time expanded beyond our original estimates.
 
 #### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
