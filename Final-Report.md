@@ -19,7 +19,7 @@ Reflect on the 8 principles that you identified in the prospectus. For each such
 From our Prospectus:
 #### 1.01. Accept full responsibility for their own work.
 
-Our team created a division of labor in the beginning of the semester in order to split up work as evenly as possible across the entire group. Each team member worked on their tasks, but we were willing to admit when we were not able to accomplish the task in its entirety and we were willing to ask for help from teammates when we got stuck. 
+> Our team created a division of labor in the beginning of the semester in order to split up work as evenly as possible across the entire group. Each team member worked on their tasks, but we were willing to admit when we were not able to accomplish the task in its entirety and we were willing to ask for help from teammates when we got stuck. 
 
 #### 3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
