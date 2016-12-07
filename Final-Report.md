@@ -17,7 +17,7 @@ The body of the report should have subsections detailing each major component of
 
 Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project.
 From our Prospectus:
-##### 1.01. Accept full responsibility for their own work.
++ 1.01. Accept full responsibility for their own work.
 
 Our team created a division of labor in the beginning of the semester in order to split up work as evenly as possible across the entire group. Each team member worked on their tasks, but we were willing to admit when we were not able to accomplish the task in its entirety and we were willing to ask for help from teammates when we got stuck. 
 
@@ -47,7 +47,7 @@ For each sprint, we switched who was tasked to be the scrum master. This positio
 
 + 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
-
+Every team member had the opportunity to work with Unity, a tool which none of us had experience with before this project. It was a valuable learning experience, but also required a lot of research before we could even begin on the game. In our first sprint and some of the time before it, we had to account for time spent learning Unity in our burndown chart calculations. Allowing for this time gave the team the opportunity to learn and prepare for each sprint.
 
 #### Teamwork Reflection
  Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
