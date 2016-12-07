@@ -35,7 +35,7 @@ At the beginning of the project, our team had the ultimate goal in mind of compl
 
 + 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
 
-
+Going into the project, none of our team had worked with Unity before, so it was difficult to determine where each member would fit best. For each sprint, we tried to make sure team members would not be stuck doing the same tasks as they had in the previous sprint. This forced us each to learn different parts of the engine, giving us all fairly in-depth experience with Unity 2D.
 
 + 7.03. Credit fully the work of others and refrain from taking undue credit.
 
