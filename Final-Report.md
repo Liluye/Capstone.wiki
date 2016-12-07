@@ -1,8 +1,8 @@
+## Final Report for The Adventures of Baldric
+
 [Final Demo](https://www.youtube.com/watch?v=kZKEpqzUVI0)
 
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
-
-## Final Report for The Adventures of Baldric
 
 ### Abstract
 A 200-300 word statement highlighting the functionality and major components of your system.
