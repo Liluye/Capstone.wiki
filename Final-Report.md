@@ -41,7 +41,7 @@ All of the sprites used were freely available from content creators for use in p
 
 #### 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
 
-For each sprint, we switched who was tasked to be the scrum master. This position had the responsibility of putting together the sprint report by collecting information from each team member on how they felt the sprint went. Through this, we were required to document our accomplishments or faults for each sprint, regardless of whether we were the scrum master or not.
+For each sprint, we switched who was tasked to be the scrum master. This position had the responsibility of putting together the sprint report by collecting information from each team member on how they felt the sprint went. Through this, we were required to document our accomplishments or faults for each sprint, regardless of whether we were the scrum master or not. We also made sure to comment all of our scripts, which made it easier to go back and figure out the best places for changes to be made within the code for future work.
 
 #### 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
