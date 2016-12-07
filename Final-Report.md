@@ -26,11 +26,28 @@ Our team created a division of labor in the beginning of the semester in order t
 At the beginning of the project, our team had the ultimate goal in mind of completing the game with all of the functionality and features listed in our feasibility study and prospectus. As we began working on the game, we realized that some of these goals were not feasible in the time frame given. Because of this, we chose to scale back the scope of our project in order to produce a working game. Included in functionality we had to scale back on is item dropping and picking up and creating multiple levels at increasing difficulty.
 
 + 3.09. Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+
+
+
 + 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+
+
 + 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+
+
+
 + 7.03. Credit fully the work of others and refrain from taking undue credit.
+
+All of the sprites used were freely available from content creators for use in projects such as ours. We also used music from a group member's friend, who gave permission and was credited in our final presentation.
+
 + 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
+For each sprint, we switched who was tasked to be the scrum master. This position had the responsibility of putting together the sprint report by collecting information from each team member on how they felt the sprint went. Through this, we were required to document our accomplishments or faults for each sprint, regardless of whether we were the scrum master or not.
+
 + 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
+
 
 #### Teamwork Reflection
  Reflect on your experiences working on a team. How have you grown as professionals in your ability to work on a team? This section may have individual subsections for each team member.
