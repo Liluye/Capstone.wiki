@@ -18,11 +18,9 @@ The Adventures of Baldric was created using two major tools, Unity and DarkRift 
 #### Unity
 The Unity game engine was used to design The Adventures of Baldric.  Unity is a very powerful tool, it assists in certain tedious aspects of game design such as collision detection and sprite implementation.  We believe Unity struck a really nice balance between what it does for you and how much code it requires you to write on your own.  It took a while to get fully used to the Unity scripting system, but once a certain level of expertise is obtained the Unity engine can be very powerful and easy to work with.
 
-#### DarkRift
+#### DarkRift / Networking 
 
-#### Networking 
-
-####Inventory system 
+#### Inventory system 
 
 #### Items
 The item system in The Adventures of Baldric was designed with inspirations from the Legend of Zelda: A Link to the Past.  There is a basic sword attack along with three unique "special" items: the boomerang, the bomb and the grappling hook.  All item functionality was written using C# scripts, each having their own unique aspects.  For example, the player object is in constant communication with the boomerang object.  On every update frame the player script updates the boomerang script on where its current location is so the boomerang can return to the player's hands.
