@@ -30,4 +30,4 @@
 |12/04|4:00PM|8:00PM|4|Made minor edits to level, added a puzzle, fixed several occurrences of layer issues|67|
 |12/04|8:00PM|11:00PM|3|Lots of communication on slack, recorded demo video (failed the final stage numerous times, had to video edit in a successful attempt, yeah I suck at my own game...), slight modifications to presentation slideshow|70|
 |12/10|8:00PM|8:30PM|0.5|Worked on final report|70.5|
-|12/11|8:00PM|9:00PM|1||Worked on final report|71.5|
+|12/11|8:00PM|9:00PM|1|Worked on final report|71.5|
