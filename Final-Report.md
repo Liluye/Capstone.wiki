@@ -8,14 +8,12 @@
 A 200-300 word statement highlighting the functionality and major components of your system.
 
 
-
 ### Introduction
 A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
 
 ### Body
-The body of the report should have subsections detailing each major component of your system.
 
-The Adventures of Baldric was created using two major tools, Unity and DarkRift and the game itself can be divided into six major categories, networking, inventory, items, enemies and level design.
+The Adventures of Baldric was created using two major tools, Unity and DarkRift, and the game itself can be divided into six major categories: networking, inventory, items, enemies and level design.
 
 #### Unity
 The Unity game engine was used to design The Adventures of Baldric.  Unity is a very powerful tool, it assists in certain tedious aspects of game design such as collision detection and sprite implementation.  We believe Unity struck a really nice balance between what it does for you and how much code it requires you to write on your own.  It took a while to get fully used to the Unity scripting system, but once a certain level of expertise is obtained the Unity engine can be very powerful and easy to work with.
@@ -79,7 +77,6 @@ Overall, we feel that we worked well as a team. We were able to communicate our 
 As a team, we had trouble with GitHub due to issues with Unity during the first sprint. Along with GitHub problems, for most of the semester we were working in different projects and scenes within Unity, which made it harder to combine our parts into a completed project at the end of each sprint. We eventually overcame this and used our group meetings as an opportunity to integrate the different pieces of the project we were working on.
 
 ### Conclusion
-State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone?
 
 Many of the major obstacles we ran into during the course of the project were caused from our inexperience with Unity in the beginning of the semester.  Several of the Unity related issues we encountered included: object to object communication, instantiating objects from scripts, animation and movement and visibility layers.  
 
