@@ -7,6 +7,8 @@
 ### Abstract
 A 200-300 word statement highlighting the functionality and major components of your system.
 
+
+
 ### Introduction
 A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
 
@@ -27,6 +29,12 @@ The inventory system was built to be a simple 3 slot inventory system. It was or
 The item system in The Adventures of Baldric was designed with inspirations from the Legend of Zelda: A Link to the Past.  There is a basic sword attack along with three unique "special" items: the boomerang, the bomb and the grappling hook.  All item functionality was written using C# scripts, each having their own unique aspects.  For example, the player object is in constant communication with the boomerang object.  On every update frame the player script updates the boomerang script on where its current location is so the boomerang can return to the player's hands.
 
 #### Enemies
+
+There are three different enemy types in the game: the zombie, the rat, and the skeleton. Each enemy has a different functionality to interact with the player and the environment, written using C# scripts like the rest of the Unity assets. All enemies will reduce the player's health by 1. 
+
+The zombie chases the player by using the current location of the player updated every frame. The zombie will face in the general direction of the character by determining where the player is in relation to itself using x,y coordinates. Unlike the zombie, the rat does not use the player's location at all. It moves randomly based on a random integer generator, changing direction when a counter hits a certain value. If the rat collides with the environment, it will update and move in a new random direction. Both the zombie and rat can be fought off and killed with the sword held by the player.
+
+Finally, the skeleton remains stationary while shooting flames at the player. When hit, the player will lose a heart. The skeleton and the flame are actually two separate prefabs with two different C# scripts. The skeleton itself will rotate to face in the general direction of the player, while the fire will move towards the location the player was at when it started its movement. If the fire hits the player, gets too far away from the skeleton, or hits the location that the player was at, it will reset to its original position, ready to be shot again.
 
 #### Level Design
 
