@@ -46,3 +46,5 @@
 |11/27/2016|4:00|8:30|4.5|Scripted opening/closing note interface and sending notes to DB, added game pause when note is open|89.5|
 |11/29/2016|3:00|6:30|3.5|Get note from DB, note spawning and note pickup, finished code to send note to DB|93|
 |11/30/2016|4:00|6:00|2|Group meeting, final integration|95|
+|12/13/2016|2:00|2:30|.5|Clean up networking code, remove Network Unity project|95.5|
+|12/13/2016|2:30|4:00|1.5|Work on final report, group reviews|97|
