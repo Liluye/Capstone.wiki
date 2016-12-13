@@ -30,3 +30,4 @@
 |11/28/2016|1:00pm|3:00pm|2|Worked on drag and drop|66|
 |11/29/2016|2:00pm|4:30pm|2.5|Finished drag and drop, added item swapping|68.5|
 |11/30/2016|4:00pm|6:00pm|2|Final group meeting|70.5|
+12/13/2016|1:00pm|2:00pm|1|Final Report|71.5|
