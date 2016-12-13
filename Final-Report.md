@@ -27,7 +27,7 @@ On the server side there are two plugins. One handles connections with the MySQL
 
 The networking was challenging in some ways and surprisingly easy in others. Since the DarkRift API and Server are the work of a single person, some of the documentation was lacking. It took some time to figure out what was handled by the server and what had to be handled by a plugin. Plus, since there are two different APIs getting them to work together was unexpectedly complicated. On the other hand, the server dealt with all the multithreading and packet dropping so that was not even a worry. Figuring out how to get both the DarkRift server and Unity to use my DataPacket object was troublesome. For a while, the packets were only recognized about half the time and it took some work to determine why.
 
-###Notes
+####Notes
 
 The note system in The Adventures of Baldric is kept pretty simple. When the game begins, three random notes are pulled from the database and placed in the level. They spawn in the same location they were left by a previous player. When Baldric runs over a note, the game pauses and a note popup appears. When the popup is closed the note sprite disappears from the level. To leave a note, just press the note icon on the side of the screen under the inventory. The game pauses and a note interface appears so the player may leave a note. Three notes may be left per playthrough. Once all three notes are saved, the button becomes disabled. When the level is finished, any notes that are left by the player are sent to the database.
 
