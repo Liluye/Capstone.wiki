@@ -42,6 +42,7 @@
 |12/4|19:00|20:30|1.5|Final presentation work|53|
 |12/4|20:30|21:00|.5|Finished commenting scripts|53.5|
 |12/4|22:00|22:30|.5|More work on presentation; group communications|54|
-|12/5|17:00|17:30|.5|Started working on the final report|54.5|
-|12/7|16:30|17:30|1|Continued working on the final report|55.5|
-|12/13|13:15|13:45|.5|Added to final report and group communications|56|
+|12/5|17:00|17:30|.5|Started working on the Ethics section of the final report|54.5|
+|12/7|16:30|17:30|1|Continued working on the Ethics section of the final report and started on the Team Overview and Conclusion|55.5|
+|12/13|13:15|13:45|.5|Added Enemy section to final report and group communications|56|
+|12/13|20:00|20:30|.5|Wrote up the Abstract section of the final report|56.5|
