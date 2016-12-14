@@ -5,8 +5,12 @@
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
 ### Abstract
-A 200-300 word statement highlighting the functionality and major components of your system.
 
+The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. Players play as Baldric, a lone adventurer whose only goal is to walk through dungeons. No need to worry about treasure or boss fights, only surviving his adventure by solving puzzles and beating up enemies.
+
+The game itself consists of one level comprised of nine different rooms, each room with a separate challenge, maze, or enemy to deal with. There are three enemies that a player could encounter: a zombie, a rat, or a skeleton, with three distinct functions or movements. Players can either avoid or fight the enemies with their sword to get past them and continue on in the level. Besides the sword, players have access to three items: a boomerang, a bomb, and a grappling hook, all of which are necessary for the player to be able to progress through the game.
+
+To create a multi-player element in the game, players are able to leave notes to other people who will play in order to either help or hinder the other player's progress through the game. At the beginning of the level we connect to a database to retrieve a selection of hints left from other players and place them throughout the game. As the game goes on, players have the option to drop up to three notes that other players may find. 
 
 ### Introduction
 A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
