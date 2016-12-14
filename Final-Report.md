@@ -5,12 +5,14 @@
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
 ### Abstract
+
 The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. The goal of the game is to make it to the end of the dungeon by solving puzzles. There is also a social aspect in the form of notes. Players may leave notes for other players to assist them with puzzles or hinder them by leading them astray. They will also receive three notes from other players that are placed in the level at the beginning of the game. The game features three different items to assist in solving puzzles and three enemies with a variety of attacks that must be defeated to progress through the level.
 
 This report consists of detailed accounts of our development tools, methods, experiences, and ethical considerations with a focus on our two technical innovations: Unity game engine and DarkRift server. First it discusses our usage of Unity and DarkRift in seven sections which cover the networking, notes, inventory, items, enemies and level design of the game. Then the group's ethical considerations are discussed, followed by a reflection of team dynamics.
 
 
 ### Introduction
+
 The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. Players play as Baldric, a lone adventurer whose only goal is to walk through dungeons. No need to worry about treasure or boss fights, only surviving his adventure by solving puzzles and beating up enemies.
 
 The game itself consists of one level comprised of nine different rooms, each room with a separate challenge, maze, or enemy to deal with. There are three enemies that a player could encounter: a zombie, a rat, or a skeleton, with three distinct functions or movements. Players can either avoid or fight the enemies with their sword to get past them and continue on in the level. Besides the sword, players have access to three items: a boomerang, a bomb, and a grappling hook, all of which are necessary for the player to be able to progress through the game.
@@ -24,9 +26,11 @@ This report contains the methods used and challenges experienced by the team whi
 The Adventures of Baldric was created using two major tools, Unity and DarkRift, and the game itself can be divided into seven major categories: networking, notes, inventory, items, enemies and level design.
 
 #### Unity
+
 The Unity game engine was used to design The Adventures of Baldric.  Unity is a very powerful tool, it assists in certain tedious aspects of game design such as collision detection and sprite implementation.  We believe Unity struck a really nice balance between what it does for you and how much code it requires you to write on your own.  It took a while to get fully used to the Unity scripting system, but once a certain level of expertise is obtained the Unity engine can be very powerful and easy to work with.
 
 #### DarkRift / Networking 
+
 The asynchronous network was built using the DarkRift networking API, which is actually two APIs, one for the server side and one for the Unity client side. DarkRift was chosen for several reasons. First it was free up to twenty connections so it fit in the group budget. Second, it was designed to integrate with Unity. Finally, the server is set up to be fully customizable with plugins written in C#. There were many reviews commending DarkRift for its flexibility and stability, so in the end it was an easy decision.
 
 The client connects to the server when the game starts and sends a request for item and note data from the database. The server queries the MySQL database for a random three items and notes, then sends that data back to the client. When the client receives the message from the server that it is finished sending data, it will disconnect then spawn the item and note sprites in the level. At the end of the level, the client gathers data on all the items left on the floor, then sends non-duplicate item data and note data to the server. When the server receives the data, it cleans the note strings for SQL injection, then places all the note and item data in the database. 
@@ -42,9 +46,11 @@ The note system in The Adventures of Baldric is kept pretty simple. When the gam
 Somehow planning for the notes interface was missed when we created our burndown chart. We made it to our final sprint and nobody had worked on the graphic popups although all the networking code was in place to handle the notes. Everybody knew we wanted to have this ability to pass notes between players but it slipped through the cracks when it came to implementing it. It did get finished on the last sprint and it turned out well, but its an example of something we could have planned better.
 
 #### Inventory system 
+
 The inventory system was built to be a simple 3 slot inventory system. It was originally going to allow stackable items but this was scrapped when we realized we weren't going to have enough items implemented in the game to make this a reasonable feature. The Inventory has a green box around the top inventory item which highlights which item is equipped. To equip an item you slide the item to the green inventory slot. Drag and drop was also implemented into the inventory system. You can drag an item from one slot to another and if the slot is empty the item will be placed in that slot. If the slot has an item in it, it will switch the two items around. If the item is dropped outside of an inventory slot it will move back to the slot it was in originally. All of the inventory system functionality was written using C# scripts. We wanted to implement a drag and drop functionality that would allow the player to drop items on the map but we didn't complete that. We also wanted to be able to pick up items and have them added to the inventory, which also did not get completed.
 
 #### Items
+
 The item system in The Adventures of Baldric was designed with inspirations from the Legend of Zelda: A Link to the Past.  There is a basic sword attack along with three unique "special" items: the boomerang, the bomb and the grappling hook.  All item functionality was written using C# scripts, each having their own unique aspects.  For example, the player object is in constant communication with the boomerang object.  On every update frame the player script updates the boomerang script on where its current location is so the boomerang can return to the player's hands.
 
 #### Enemies
@@ -56,6 +62,8 @@ The zombie chases the player by using the current location of the player updated
 Finally, the skeleton remains stationary while shooting flames at the player. When hit, the player will lose a heart. The skeleton and the flame are actually two separate prefabs with two different C# scripts. The skeleton itself will rotate to face in the general direction of the player, while the fire will move towards the location the player was at when it started its movement. If the fire hits the player, gets too far away from the skeleton, or hits the location that the player was at, it will reset to its original position, ready to be shot again.
 
 #### Level Design
+
+The stage featured in the demo consists of 9 equally sized rooms. Each room has its own puzzles or obstacles. Most puzzles were designed as ways to learn more about Unity and test the limits of the engine. This provided an excellent way to learn about scripting. One difficulty was managing what interactions were handled in which script; for example, the camera and on-screen health are altered in the player character script but pushing boxes is handled by a script shared by all boxes. 
 
 ### Software Engineering Code of Ethics and Professional Practice Issues
 
