@@ -5,7 +5,7 @@
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
 ### Abstract
-The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. The goal of the game is to make it to the end of the dungeon by solving puzzles. There is also a social aspect in the form of notes. Players may leave notes for other players to assist them with puzzles or hinder them by leading them astray. They will also receive three notes from other players that are placed in the level at the beginning of the game. This report consists of detailed accounts of our development tools, methods, experiences, and ethical considerations.
+The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. The goal of the game is to make it to the end of the dungeon by solving puzzles. There is also a social aspect in the form of notes. Players may leave notes for other players to assist them with puzzles or hinder them by leading them astray. They will also receive three notes from other players that are placed in the level at the beginning of the game. This report consists of detailed accounts of our development tools, methods, experiences, and ethical considerations with a focus on our two technical innovations: Unity Game Engine and DarkRift Server.
 
 
 ### Introduction
@@ -15,7 +15,7 @@ The game itself consists of one level comprised of nine different rooms, each ro
 
 To create a multi-player element in the game, players are able to leave notes to other people who will play in order to either help or hinder the other player's progress through the game. At the beginning of the level we connect to a database to retrieve a selection of hints left from other players and place them throughout the game. As the game goes on, players have the option to drop up to three notes that other players may find. 
 
-This report contains the various tools, methods, and challenges the team had while making The Adventures of Baldric. It also discusses how we worked at a team and ethical considerations we kept in mind during planning and development.
+This report contains the methods and challenges the team had while making The Adventures of Baldric using Unity Game Engine and DarkRift Server. It also discusses how we worked as a team and ethical considerations we kept in mind during planning and development.
 
 ### Body
 
