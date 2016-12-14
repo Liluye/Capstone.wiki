@@ -19,7 +19,7 @@ To create a multi-player element in the game, players are able to leave notes to
 
 This report contains the methods used and challenges experienced by the team while making The Adventures of Baldric using the Unity game engine and DarkRift server. This sections is divided into seven topics covering the networking, notes, inventory, items, enemies and level design in the game. It also discusses how we worked as a team and ethical considerations we kept in mind during planning and development.
 
-### Body
+### Technical Innovation
 
 The Adventures of Baldric was created using two major tools, Unity and DarkRift, and the game itself can be divided into seven major categories: networking, notes, inventory, items, enemies and level design.
 
