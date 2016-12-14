@@ -5,15 +5,17 @@
 [Final Presentation](https://docs.google.com/presentation/d/1VbQIfBoMvQJju2T4W9bV4u5QNsx1I8XuL2pk6Bciv7s/edit?usp=sharing)
 
 ### Abstract
+The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. The goal of the game is to make it to the end of the dungeon by solving puzzles. There is also a social aspect in the form of notes. Players may leave notes for other players to assist them with puzzles or hinder them by leading them astray. They will also receive three notes from other players that are placed in the level at the beginning of the game. This report consists of detailed accounts of our development tools, methods, experiences, and ethical considerations.
 
+
+### Introduction
 The Adventures of Baldric is a top-down 2D asynchronous maze/puzzle game created using the Unity game engine. Players play as Baldric, a lone adventurer whose only goal is to walk through dungeons. No need to worry about treasure or boss fights, only surviving his adventure by solving puzzles and beating up enemies.
 
 The game itself consists of one level comprised of nine different rooms, each room with a separate challenge, maze, or enemy to deal with. There are three enemies that a player could encounter: a zombie, a rat, or a skeleton, with three distinct functions or movements. Players can either avoid or fight the enemies with their sword to get past them and continue on in the level. Besides the sword, players have access to three items: a boomerang, a bomb, and a grappling hook, all of which are necessary for the player to be able to progress through the game.
 
 To create a multi-player element in the game, players are able to leave notes to other people who will play in order to either help or hinder the other player's progress through the game. At the beginning of the level we connect to a database to retrieve a selection of hints left from other players and place them throughout the game. As the game goes on, players have the option to drop up to three notes that other players may find. 
 
-### Introduction
-A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report.
+This report contains the various tools, methods, and challenges the team had while making The Adventures of Baldric. It also discusses how we worked at a team and ethical considerations we kept in mind during planning and development.
 
 ### Body
 
